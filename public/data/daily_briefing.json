@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-29",
-  "day_of_week": "Sunday",
-  "theme_code": "THEME_WEEKEND_BUY",
+  "date": "2026-11-30",
+  "day_of_week": "Monday",
+  "theme_code": "THEME_WEEKLY_TREND",
   "meta_info": {
-    "period_days": 20,
+    "period_days": 5,
     "total_count": 5,
-    "source_desc": "최근 20일간 데이터"
+    "source_desc": "최근 5일간 데이터"
   },
   "items": [
     {
@@ -13,34 +13,34 @@
       "ticker": "SOXL",
       "name": "",
       "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": 2373892605.0,
+      "value": 750280419.0,
       "type": "NET_BUY",
       "desc_key": "매수 1위"
     },
     {
       "rank": 2,
-      "ticker": "NVDA",
+      "ticker": "",
       "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 795711646.0,
+      "raw_name": "ANTHROPIC PBC-CL A",
+      "value": 279649927.0,
       "type": "NET_BUY",
       "desc_key": "매수 2위"
     },
     {
       "rank": 3,
-      "ticker": "TQQQ",
+      "ticker": "NVDA",
       "name": "",
-      "raw_name": "PROSHARES ULTRAPRO QQQ ETF",
-      "value": 731349988.0,
+      "raw_name": "NVIDIA CORP",
+      "value": 174639676.0,
       "type": "NET_BUY",
       "desc_key": "매수 3위"
     },
     {
       "rank": 4,
-      "ticker": "GOOGL",
+      "ticker": "TQQQ",
       "name": "",
-      "raw_name": "ALPHABET INC CL A",
-      "value": 729895862.0,
+      "raw_name": "PROSHARES ULTRAPRO QQQ ETF",
+      "value": 165340700.0,
       "type": "NET_BUY",
       "desc_key": "매수 4위"
     },
@@ -49,7 +49,7 @@
       "ticker": "QLD",
       "name": "",
       "raw_name": "PROSHARES ULTRA QQQ ETF",
-      "value": 508672803.0,
+      "value": 123356268.0,
       "type": "NET_BUY",
       "desc_key": "매수 5위"
     }
