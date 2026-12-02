@@ -82,4 +82,9 @@ def fix_last_row(prices, max_workers=8, market="us"):
             prices.loc[last, sym] = p
             n += 1
     print(f"🩹 마지막 거래일({str(last)[:10]}) 빈 종가 {len(missing)}개 중 {n}개 현재가로 보정")
+    # 절반 넘게 비면 야후가 그날 일봉을 아직 못 만든 것 → 그 날은 통째로 빼고 다음 실행에 맡김
+    # (2026-12-02: 12-01 빈 종가 474개, 현재가 보정 0개 → 섹터 RS 계산 IndexError)
+    if prices.loc[last].isna().mean() > 0.5:
+        print(f"⏸ {str(last)[:10]} 종가 절반 이상 비어 있음 → 그 날 제외")
+        prices = prices.iloc[:-1]
     return prices

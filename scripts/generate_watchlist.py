@@ -707,16 +707,17 @@ def main():
     sector_rs_slope_dir_dict    = {}   # RS Line EMA 기울기 방향 ("up"/"down"/"flat")
     sector_rs_slope_days_dict   = {}   # 해당 기울기 방향으로 연속한 거래일 수
     for etf in sector_etfs:
-        if etf not in prices.columns:
+        diff = None
+        if etf in prices.columns:
+            etf_ret = prices[etf].dropna().pct_change(RS_WINDOW_SECTOR) * 100
+            diff    = (etf_ret.reindex(spy_returns_sector.index) - spy_returns_sector).dropna()
+        if diff is None or diff.empty:
             sector_rs_dict[etf]           = None
             sector_rs_history_dict[etf]   = []
             sector_rs_days_dict[etf]      = 0
             sector_rs_slope_dir_dict[etf]  = "flat"
             sector_rs_slope_days_dict[etf] = 0
             continue
-        etf_ret = prices[etf].dropna().pct_change(RS_WINDOW_SECTOR) * 100
-        aligned = etf_ret.reindex(spy_returns_sector.index)
-        diff    = (aligned - spy_returns_sector).dropna()
         sector_rs_dict[etf] = round(float(diff.iloc[-1]), 3)
         sector_rs_history_dict[etf] = [
             {"d": str(idx.date()), "v": round(float(val), 3)}
