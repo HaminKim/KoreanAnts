@@ -19,19 +19,19 @@
     },
     {
       "rank": 2,
-      "ticker": "",
+      "ticker": "TSLA",
       "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": -135025914.0,
+      "raw_name": "TESLA INC",
+      "value": -129475245.0,
       "type": "NET_SELL",
       "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "TSLA",
+      "ticker": "",
       "name": "",
-      "raw_name": "TESLA INC",
-      "value": -133288483.0,
+      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+      "value": -83188003.0,
       "type": "NET_SELL",
       "desc_key": "매도 3위"
     },
@@ -40,7 +40,7 @@
       "ticker": "MSFT",
       "name": "",
       "raw_name": "MICROSOFT CORP",
-      "value": -71767175.0,
+      "value": -69743426.0,
       "type": "NET_SELL",
       "desc_key": "매도 4위"
     },
@@ -49,7 +49,7 @@
       "ticker": "BE",
       "name": "",
       "raw_name": "BLOOM ENERGY CORP CL A",
-      "value": -69052246.0,
+      "value": -61677966.0,
       "type": "NET_SELL",
       "desc_key": "매도 5위"
     }
