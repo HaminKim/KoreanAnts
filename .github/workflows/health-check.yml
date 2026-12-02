@@ -2,11 +2,15 @@ name: Health Check (매일 점검 · 재실행 · 메일 보고)
 
 # 매일 11:00 KST: 자동 작업 3개와 데이터·사이트를 점검하고,
 # 문제가 있으면 해당 작업을 1번 다시 돌린 뒤 결과를 메일로 보낸다.
+# 아침 07:20·07:45 KST (--morning): 종목 주가·S&P/나스닥이 전날 미국장까지 있는지 보고, 없으면 다시 돌리고,
+# 쌓인 변경을 배포 → 8시 전에 사이트에 전날 데이터가 다 있게 (2026-12-02 사용자 요청). 문제 있을 때만 메일.
 # 내용은 scripts/health/check.py 참고.
 # Secrets: GMAIL_USER (보내는 Gmail 주소), GMAIL_APP_PASSWORD (Gmail 앱 비밀번호), MAIL_TO (선택, 없으면 GMAIL_USER)
 on:
   schedule:
     - cron: "0 2 * * *"   # 11:00 KST (UTC 02:00)
+    - cron: "20 22 * * *" # 07:20 KST 아침 점검·배포
+    - cron: "45 22 * * *" # 07:45 KST 아침 점검·배포 (GitHub 이 예약을 빼먹을 때 대비)
   workflow_dispatch: {}
 
 permissions:
@@ -41,4 +45,9 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python scripts/health/check.py
+        run: |
+          if [ "${{ github.event.schedule }}" = "20 22 * * *" ] || [ "${{ github.event.schedule }}" = "45 22 * * *" ]; then
+            python scripts/health/check.py --morning
+          else
+            python scripts/health/check.py
+          fi

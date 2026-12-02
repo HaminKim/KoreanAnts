@@ -4,8 +4,12 @@
 GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 커밋하지 말 것). 사용자와는 한국어(해요체)로 대화.
 
 ## 브랜치·배포
-- 배포는 하루 2번 예약 (2026-10-31, Vercel Deployment Storage 10GB 초과 대응): `main` 에 푸시해도 바로 배포 안 됨. `scripts/vercel-ignore.sh` 가 `chore(deploy)` 커밋과 메시지에 `[deploy]` 가 있는 커밋만 빌드하고, `.github/workflows/deploy-daily.yml` 이 10:30·00:30 KST 에 빈 `chore(deploy)` 커밋으로 쌓인 변경을 배포. 급하면 커밋 메시지에 `[deploy]` 또는 deploy-daily 수동 실행.
+- 배포는 하루 2번 예약 (2026-10-31, Vercel Deployment Storage 10GB 초과 대응): `main` 에 푸시해도 바로 배포 안 됨. `scripts/vercel-ignore.sh` 가 `chore(deploy)` 커밋과 메시지에 `[deploy]` 가 있는 커밋만 빌드하고, `.github/workflows/deploy-daily.yml` 이 07:55·00:30 KST 에 빈 `chore(deploy)` 커밋으로 쌓인 변경을 배포 (2026-12-02 10:30 → 07:55). 급하면 커밋 메시지에 `[deploy]` 또는 deploy-daily 수동 실행.
   - 예외 (2026-11-18, 사용자 요청: 개미 심리를 아침 8:50 전에 보고 싶음): `daily-sync.yml` 이 Seibro 새 날짜를 받은 실행은 JSON 커밋에 `[deploy]` 를 붙여 바로 배포. (2026-11-28 변경, 사용자 요청: 오전 8시 전 반영) Seibro 는 자정에 올린다고 함(사용자. 다만 2026-11 로그상 02~03시 조회는 빈 결과) → 00:07·03:07·04:47·06:27 예약 실행, 00~07시에 시작한 실행은 못 받으면 10분마다 재시도하며 대기(시작 후 5시간 또는 07:45 까지) (GitHub 이 예약 실행을 자주 빼먹어서 하나만 걸려도 되게). 실행은 concurrency 로 하나씩. 매크로 리뉴얼은 `renewal` 브랜치로 시작했지만 지금은 `main` 과 같은 커밋으로 맞춰 운영 중 (main 푸시 후 `git push origin main:renewal` 로 동기화).
+- 아침 8시 전 완성 (2026-12-02, 사용자 요청: 8~9시에 볼 때 전날 미국 데이터가 다 있어야 함): 미국장 마감 = 06:00 KST(서머타임 05:00)
+  - 뉴욕 16:15 전에 받은 오늘 시세는 종가로 안 넣음 (`scripts/price_utils.py` `drop_unclosed`, 한국 종목은 15:45 KST). 야후 마지막 날 종가가 절반 넘게 비면 그 날 제외
+  - `health-check.yml` 07:20·07:45 KST `--morning`: 종목 주가(AAPL·MSFT·NVDA flow)·S&P/나스닥(landing)이 마지막 미국 거래일까지 있는지 → 없으면 해당 작업 재실행 → deploy-daily 실행. 문제 있을 때만 메일
+  - 개미 선(Seibro)은 구조적으로 미국 거래일보다 늦음: 미국 T일 → Seibro T+2 영업일 → 그 다음 날 새벽 수집 (예: 미국 12-01 → 12-04 새벽)
 - 매일 점검 (2026-11-08, 사용자 요청): `.github/workflows/health-check.yml` 이 11:00 KST 에 `scripts/health/check.py` 실행 → 작업 3개 결과·데이터 신선도·사이트 반영 점검, 문제 있으면 해당 작업 1번 재실행(+예약 배포) 후 Gmail 로 보고. Secrets `GMAIL_USER`·`GMAIL_APP_PASSWORD`(·`MAIL_TO`). 로컬 시험 `py scripts/health/check.py --dry-run`
 - 커밋 메시지 형식: `feat(macro): ...`, `chore(data): ...` 처럼 영역 접두어 + 한국어 설명.
 - 로컬(Windows)에서는 `python` 이 스토어 바로가기라 동작하지 않음 → `py` 사용.
