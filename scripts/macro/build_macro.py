@@ -156,6 +156,12 @@ def fetch_yahoo(sid):
     h = yf.Ticker(sid).history(start="1968-01-01", auto_adjust=False)
     s = h["Close"].dropna()
     s.index = pd.to_datetime(s.index.date)
+    # 장 마감 전이면 오늘(뉴욕) 장중 값은 빼기 (scripts/price_utils.py 와 같은 규칙)
+    from datetime import datetime, time
+    from zoneinfo import ZoneInfo
+    ny = datetime.now(ZoneInfo("America/New_York"))
+    if ny.time() < time(16, 15):
+        s = s[s.index.date != ny.date()]
     return s.sort_index(), {}
 
 

@@ -920,7 +920,7 @@ def _batch_download(tickers: list, period: str = "2y", chunk_size: int = 80) -> 
         time.sleep(random.uniform(0.5, 1.0))
     if not all_series:
         return pd.DataFrame()
-    return fix_last_row(pd.DataFrame(all_series))
+    return fix_last_row(pd.DataFrame(all_series), market="kr")
 
 
 # ─────────────────────────────────────────
