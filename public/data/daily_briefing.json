@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-03",
-  "day_of_week": "Thursday",
-  "theme_code": "THEME_MID_SELL",
+  "date": "2026-12-04",
+  "day_of_week": "Friday",
+  "theme_code": "THEME_HOT_FRIDAY",
   "meta_info": {
-    "period_days": 10,
+    "period_days": 5,
     "total_count": 5,
-    "source_desc": "최근 10일간 데이터"
+    "source_desc": "최근 5일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "",
+      "ticker": "NVDA",
       "name": "",
-      "raw_name": "MERCK N CO INC",
-      "value": -158643721.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 1위"
+      "raw_name": "NVIDIA CORP",
+      "value": 91677380.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 1위"
     },
     {
       "rank": 2,
-      "ticker": "TSLA",
+      "ticker": "",
       "name": "",
-      "raw_name": "TESLA INC",
-      "value": -129475245.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 2위"
+      "raw_name": "ANTHROPIC PBC CL. A O.N.",
+      "value": 67943753.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 2위"
     },
     {
       "rank": 3,
-      "ticker": "",
+      "ticker": "META",
       "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": -83188003.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 3위"
+      "raw_name": "META PLATFORMS INC CL A",
+      "value": 52541684.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 3위"
     },
     {
       "rank": 4,
-      "ticker": "MSFT",
+      "ticker": "",
       "name": "",
-      "raw_name": "MICROSOFT CORP",
-      "value": -69743426.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 4위"
+      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+      "value": 47456929.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 4위"
     },
     {
       "rank": 5,
-      "ticker": "BE",
-      "name": "",
-      "raw_name": "BLOOM ENERGY CORP CL A",
-      "value": -61677966.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 5위"
+      "ticker": "PANW",
+      "name": "PANW",
+      "raw_name": "PALO ALTO NETWORKS INC",
+      "value": 43710889.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 5위"
     }
   ]
 }
