@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
-  "day_of_week": "Monday",
-  "theme_code": "THEME_WEEKLY_TREND",
+  "date": "2026-12-08",
+  "day_of_week": "Tuesday",
+  "theme_code": "THEME_PANIC_SELL",
   "meta_info": {
     "period_days": 5,
     "total_count": 5,
@@ -10,48 +10,48 @@
   "items": [
     {
       "rank": 1,
-      "ticker": "NVDA",
+      "ticker": "SOXL",
       "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 94214691.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
+      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+      "value": -631206463.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 1위"
     },
     {
       "rank": 2,
-      "ticker": "",
+      "ticker": "MSFT",
       "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": 78599993.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
+      "raw_name": "MICROSOFT CORP",
+      "value": -118203309.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "",
+      "ticker": "TSLA",
       "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 67955590.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
+      "raw_name": "TESLA INC",
+      "value": -117609017.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 3위"
     },
     {
       "rank": 4,
-      "ticker": "META",
+      "ticker": "TSLL",
       "name": "",
-      "raw_name": "META PLATFORMS INC CL A",
-      "value": 52541684.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 4위"
+      "raw_name": "DIREXION DAILY TSLA BULL 2X SHARES",
+      "value": -34914224.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
     },
     {
       "rank": 5,
-      "ticker": "PANW",
-      "name": "PANW",
-      "raw_name": "PALO ALTO NETWORKS INC",
-      "value": 43710889.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 5위"
+      "ticker": "KORU",
+      "name": "",
+      "raw_name": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
+      "value": -27693387.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 5위"
     }
   ]
 }
