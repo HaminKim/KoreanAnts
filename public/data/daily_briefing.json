@@ -1,66 +1,57 @@
 {
-  "date": "2026-12-09",
-  "day_of_week": "Wednesday",
-  "theme_code": "THEME_VS_MATCH",
+  "date": "2026-12-10",
+  "day_of_week": "Thursday",
+  "theme_code": "THEME_MID_SELL",
   "meta_info": {
     "period_days": 10,
-    "total_count": 6,
+    "total_count": 5,
     "source_desc": "최근 10일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "NVDA",
+      "ticker": "MSFT",
       "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 372223689.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
-    },
-    {
-      "rank": 2,
-      "ticker": "SOXL",
-      "name": "",
-      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": 210516282.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
-    },
-    {
-      "rank": 3,
-      "ticker": "",
-      "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 172427574.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
-    },
-    {
-      "rank": 1,
-      "ticker": "TSLA",
-      "name": "",
-      "raw_name": "TESLA INC",
-      "value": -197100567.0,
+      "raw_name": "MICROSOFT CORP",
+      "value": -143349123.0,
       "type": "NET_SELL",
       "desc_key": "매도 1위"
     },
     {
       "rank": 2,
-      "ticker": "",
+      "ticker": "AMZN",
       "name": "",
-      "raw_name": "MERCK N CO INC",
-      "value": -153153852.0,
+      "raw_name": "AMAZON.COM INC",
+      "value": -119929518.0,
       "type": "NET_SELL",
       "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "MSFT",
+      "ticker": "TSLA",
       "name": "",
-      "raw_name": "MICROSOFT CORP",
-      "value": -151321944.0,
+      "raw_name": "TESLA INC",
+      "value": -101018245.0,
       "type": "NET_SELL",
       "desc_key": "매도 3위"
+    },
+    {
+      "rank": 4,
+      "ticker": "",
+      "name": "",
+      "raw_name": "MERCK N CO INC",
+      "value": -74682774.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
+    },
+    {
+      "rank": 5,
+      "ticker": "TSLL",
+      "name": "",
+      "raw_name": "DIREXION DAILY TSLA BULL 2X SHARES",
+      "value": -35502813.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 5위"
     }
   ]
 }
