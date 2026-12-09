@@ -7184,9 +7184,9 @@
     },
     {
       "d": "2024-04-15",
-      "actual": 11.58,
-      "estimate": 8.7,
-      "surp": 33.1,
+      "actual": 11.56,
+      "estimate": 8.64,
+      "surp": 33.85,
       "revenue": null
     },
     {
@@ -26983,8 +26983,8 @@
     {
       "d": "2024-02-06",
       "actual": -0.36,
-      "estimate": -0.26,
-      "surp": -36.31,
+      "estimate": -0.18,
+      "surp": -104.42,
       "revenue": null
     },
     {
@@ -26997,8 +26997,8 @@
     {
       "d": "2024-07-23",
       "actual": 1.33,
-      "estimate": 1.01,
-      "surp": 31.52,
+      "estimate": 1.06,
+      "surp": 25.76,
       "revenue": null
     },
     {
@@ -27032,8 +27032,8 @@
     {
       "d": "2025-11-04",
       "actual": 3.28,
-      "estimate": 2.02,
-      "surp": 62.77,
+      "estimate": 2.13,
+      "surp": 53.63,
       "revenue": null
     },
     {
@@ -33175,13 +33175,6 @@
   ],
   "LULU": [
     {
-      "d": "2023-12-07",
-      "actual": 1.96,
-      "estimate": 2.29,
-      "surp": -14.55,
-      "revenue": null
-    },
-    {
       "d": "2024-03-21",
       "actual": 5.29,
       "estimate": 5.03,
@@ -33256,6 +33249,13 @@
       "actual": 2.92,
       "estimate": 1.79,
       "surp": 63.34,
+      "revenue": null
+    },
+    {
+      "d": "2026-12-08",
+      "actual": 1.74,
+      "estimate": 1.05,
+      "surp": 66.43,
       "revenue": null
     }
   ],
