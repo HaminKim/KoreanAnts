@@ -10739,13 +10739,6 @@
   ],
   "UEC": [
     {
-      "d": "2023-12-11",
-      "actual": -0.02,
-      "estimate": -0.01,
-      "surp": -81.0,
-      "revenue": null
-    },
-    {
       "d": "2024-03-11",
       "actual": 0.01,
       "estimate": 0.01,
@@ -10820,6 +10813,13 @@
       "actual": -0.12,
       "estimate": -0.05,
       "surp": -140.0,
+      "revenue": null
+    },
+    {
+      "d": "2026-12-10",
+      "actual": -0.09,
+      "estimate": -0.01,
+      "surp": -1250.67,
       "revenue": null
     }
   ],
