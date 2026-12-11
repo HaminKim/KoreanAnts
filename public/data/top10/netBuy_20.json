@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "days": 20,
   "range": {
-    "start": "2026-11-11",
-    "end": "2026-12-10",
+    "start": "2026-11-13",
+    "end": "2026-12-11",
     "count": 20
   },
   "items": [
     {
       "rank": 1,
       "ticker": "NVIDIA CORP",
-      "value": 1138734066.0
+      "value": 1124208224.0
     },
     {
       "rank": 2,
       "ticker": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": 980978685.0
+      "value": 1109868385.0
     },
     {
       "rank": 3,
       "ticker": "PROSHARES ULTRAPRO QQQ ETF",
-      "value": 400957362.0
+      "value": 353339987.0
     },
     {
       "rank": 4,
       "ticker": "SPACE EXPLORATION TECHN-CL A",
-      "value": 340069981.0
+      "value": 314013559.0
     },
     {
       "rank": 5,
@@ -35,142 +35,142 @@
     {
       "rank": 6,
       "ticker": "PROSHARES ULTRA QQQ ETF",
-      "value": 268991485.0
+      "value": 267494704.0
     },
     {
       "rank": 7,
       "ticker": "PALO ALTO NETWORKS INC",
-      "value": 190092691.0
+      "value": 190504253.0
     },
     {
       "rank": 8,
       "ticker": "INVESCO NASDAQ 100 ETF",
-      "value": 179812640.0
+      "value": 172820188.0
     },
     {
       "rank": 9,
       "ticker": "ANTHROPIC PBC CL. A O.N.",
-      "value": 165167676.0
+      "value": 170701434.0
     },
     {
       "rank": 10,
-      "ticker": "INVESCO QQQ TRUST SRS 1 ETF",
-      "value": 155751046.0
-    },
-    {
-      "rank": 11,
       "ticker": "ISHARES CORE SP 500 ETF",
       "value": 154107359.0
     },
     {
+      "rank": 11,
+      "ticker": "INVESCO QQQ TRUST SRS 1 ETF",
+      "value": 135290014.0
+    },
+    {
       "rank": 12,
-      "ticker": "ALPHABET INC CL A",
-      "value": 98805472.0
+      "ticker": "META PLATFORMS INC CL A",
+      "value": 92569065.0
     },
     {
       "rank": 13,
-      "ticker": "META PLATFORMS INC CL A",
-      "value": 97520085.0
+      "ticker": "IRIS ENERGY LTD",
+      "value": 91683801.0
     },
     {
       "rank": 14,
-      "ticker": "IRIS ENERGY LTD",
-      "value": 96777135.0
+      "ticker": "CLOUDFLARE INC",
+      "value": 86263268.0
     },
     {
       "rank": 15,
-      "ticker": "CLOUDFLARE INC",
-      "value": 89075290.0
+      "ticker": "ALPHABET INC CL A",
+      "value": 77872838.0
     },
     {
       "rank": 16,
-      "ticker": "ISHARES SEMICONDUCTOR ETF",
-      "value": 65417894.0
+      "ticker": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+      "value": 60419522.0
     },
     {
       "rank": 17,
-      "ticker": "ISHARES 0-3 MONTH TREASURY BOND ETF",
-      "value": 64346193.0
-    },
-    {
-      "rank": 18,
       "ticker": "APPLOVIN CL A ORD",
       "value": 59670045.0
     },
     {
-      "rank": 19,
-      "ticker": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
-      "value": 57850818.0
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "ticker": "SNOWFLAKE INC",
       "value": 55962485.0
     },
     {
+      "rank": 19,
+      "ticker": "IONQ INC. CL.A DL- 0001",
+      "value": 55734692.0
+    },
+    {
+      "rank": 20,
+      "ticker": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
+      "value": 51642890.0
+    },
+    {
       "rank": 21,
-      "ticker": "J.P. MORGAN NASDAQ EQUITY PREMIUM INCOME ETF",
-      "value": 49799489.0
+      "ticker": "ISHARES SEMICONDUCTOR ETF",
+      "value": 46181718.0
     },
     {
       "rank": 22,
+      "ticker": "J.P. MORGAN NASDAQ EQUITY PREMIUM INCOME ETF",
+      "value": 45385956.0
+    },
+    {
+      "rank": 23,
       "ticker": "ZETA GLOBAL HOLDINGS CORP CL A",
       "value": 41245142.0
     },
     {
-      "rank": 23,
-      "ticker": "IONQ INC. CL.A DL- 0001",
-      "value": 37985402.0
-    },
-    {
       "rank": 24,
-      "ticker": "SPDR BLOOMBERG 1-3 MONTH T-BILL ETF SPLR 005544852 US78464A6800",
-      "value": 37809812.0
+      "ticker": "SPDR PORTFOLIO SP 500 ETF",
+      "value": 36619300.0
     },
     {
       "rank": 25,
-      "ticker": "ADVANCED MICRO DEVICES INC",
-      "value": 36280912.0
-    },
-    {
-      "rank": 26,
       "ticker": "NEOS NASDAQ 100 HIGH INCOME ETF",
       "value": 35773668.0
     },
     {
+      "rank": 26,
+      "ticker": "SPDR BLOOMBERG 1-3 MONTH T-BILL ETF SPLR 005544852 US78464A6800",
+      "value": 30606163.0
+    },
+    {
       "rank": 27,
-      "ticker": "SPDR PORTFOLIO SP 500 ETF",
-      "value": 32859643.0
-    },
-    {
-      "rank": 28,
-      "ticker": "ALPHA ARCHITECT 1-3 MONTH BOX ETF",
-      "value": 32431187.0
-    },
-    {
-      "rank": 29,
       "ticker": "BERKSHIRE HATHAWAY INC CL B",
       "value": 30204727.0
     },
     {
-      "rank": 30,
+      "rank": 28,
       "ticker": "YANDEX NV CL A",
       "value": 28964444.0
     },
     {
-      "rank": 31,
+      "rank": 29,
       "ticker": "CEREBRAS SYSTEMS INC",
       "value": 27201220.0
     },
     {
-      "rank": 32,
+      "rank": 30,
       "ticker": "VOLATILITY SHARES TRUST 2X ETHER ETF NEW SPLR 974476707 US92864M4006",
       "value": 26335453.0
     },
     {
-      "rank": 33,
+      "rank": 31,
+      "ticker": "MICROSTRATEGY INC CL A",
+      "value": 25283637.0
+    },
+    {
+      "rank": 32,
       "ticker": "2X BITCOIN STRATEGY ETF",
-      "value": 25950297.0
+      "value": 23913834.0
+    },
+    {
+      "rank": 33,
+      "ticker": "ALPHA ARCHITECT 1-3 MONTH BOX ETF",
+      "value": 22758611.0
     },
     {
       "rank": 34,
@@ -180,147 +180,147 @@
     {
       "rank": 35,
       "ticker": "CROWDSTRIKE HOLDINGS CL A ORD",
-      "value": 22348578.0
+      "value": 21758128.0
     },
     {
       "rank": 36,
-      "ticker": "MICROSTRATEGY INC CL A",
-      "value": 21970614.0
-    },
-    {
-      "rank": 37,
-      "ticker": "SPDR SP 500 ETF TRUST",
-      "value": 21599298.0
-    },
-    {
-      "rank": 38,
       "ticker": "GRANITESHARES 2.0X LONG NVDA DAILY ETF",
       "value": 20188041.0
     },
     {
-      "rank": 39,
-      "ticker": "PALANTIR TECHNOLOGIES INC CL A",
-      "value": 18613872.0
+      "rank": 37,
+      "ticker": "SPDR SP 500 ETF TRUST",
+      "value": 16601461.0
     },
     {
-      "rank": 40,
+      "rank": 38,
       "ticker": "SHOPIFY INC CL A",
       "value": 16434592.0
     },
     {
-      "rank": 41,
-      "ticker": "ALPHABET INC CL C CHAN 39527405649 US38259P7069",
-      "value": 16155381.0
-    },
-    {
-      "rank": 42,
+      "rank": 39,
       "ticker": "OHMYHOME LIMITED SPLR 2642417553002 KYG6S38M1235",
       "value": 15656972.0
     },
     {
-      "rank": 43,
-      "ticker": "II-VI INCORPORATED Com CHAN 009623241 US9021041085",
-      "value": 14859221.0
+      "rank": 40,
+      "ticker": "PROSHARES ULTRA BITCOIN ETF",
+      "value": 14596461.0
     },
     {
-      "rank": 44,
+      "rank": 41,
       "ticker": "CoreWeave Inc",
       "value": 14023967.0
     },
     {
-      "rank": 45,
+      "rank": 42,
+      "ticker": "ALPHABET INC CL C CHAN 39527405649 US38259P7069",
+      "value": 13887245.0
+    },
+    {
+      "rank": 43,
+      "ticker": "PALANTIR TECHNOLOGIES INC CL A",
+      "value": 13762649.0
+    },
+    {
+      "rank": 44,
       "ticker": "Circle Internet",
       "value": 13491046.0
     },
     {
+      "rank": 45,
+      "ticker": "ADVANCED MICRO DEVICES INC",
+      "value": 12806384.0
+    },
+    {
       "rank": 46,
-      "ticker": "PROSHARES ULTRA BITCOIN ETF",
-      "value": 12166107.0
+      "ticker": "II-VI INCORPORATED Com CHAN 009623241 US9021041085",
+      "value": 11623435.0
     },
     {
       "rank": 47,
-      "ticker": "VANECK SEMICONDUCTOR ETF CHAN 39610601171 US57060U2336",
-      "value": 11991154.0
-    },
-    {
-      "rank": 48,
-      "ticker": "SNDSK CRP ORD WI",
-      "value": 10324570.0
-    },
-    {
-      "rank": 49,
       "ticker": "GITLAB INC CL A",
       "value": 8433645.0
     },
     {
-      "rank": 50,
+      "rank": 48,
       "ticker": "EXXONMOBIL",
       "value": 7787964.0
     },
     {
-      "rank": 51,
+      "rank": 49,
       "ticker": "CATERPILLAR INC",
       "value": 7016141.0
     },
     {
-      "rank": 52,
-      "ticker": "LUMENTUM HOLDINGS INC SOFF 39520207144 US46612J5074",
-      "value": 6944732.0
-    },
-    {
-      "rank": 53,
+      "rank": 50,
       "ticker": "CREDO TECHNOLOGY GROUP HOLDING LTD",
       "value": 6535725.0
     },
     {
-      "rank": 54,
+      "rank": 51,
       "ticker": "SKYLINE BUILDERS GROUP HOLDING LIMITED",
       "value": 6173942.0
     },
     {
-      "rank": 55,
-      "ticker": "MODEXUS SOLUTIONS ORD",
-      "value": 6122983.0
-    },
-    {
-      "rank": 56,
+      "rank": 52,
       "ticker": "ROBLOX CORP CL A",
       "value": 5765984.0
     },
     {
-      "rank": 57,
+      "rank": 53,
       "ticker": "-1X SHORT VIX FUTURES ETF",
       "value": 5575718.0
     },
     {
-      "rank": 58,
+      "rank": 54,
       "ticker": "FIRST TRUST NASDAQ CYBERSECURITY ETF",
       "value": 5528713.0
     },
     {
-      "rank": 59,
+      "rank": 55,
       "ticker": "HEALTH CARE SELECT SECTOR SPDR FUND ETF",
       "value": 5416296.0
     },
     {
-      "rank": 60,
+      "rank": 56,
       "ticker": "DIREXION DAILY TECHNOLOGY BULL 3X SHS ETF",
       "value": 5396138.0
     },
     {
-      "rank": 61,
+      "rank": 57,
       "ticker": "GOLDEN HEAVEN GROUP HOLDING New Cl A Ord Shs Us 0.125 SPLR 983792333 KYG3959D2087",
       "value": 5304915.0
     },
     {
-      "rank": 62,
+      "rank": 58,
+      "ticker": "BITMINE IMMERSION TECHNOLOGI",
+      "value": 5220476.0
+    },
+    {
+      "rank": 59,
       "ticker": "ORACLE CORP",
       "value": 5020340.0
     },
     {
-      "rank": 63,
+      "rank": 60,
+      "ticker": "VANECK SEMICONDUCTOR ETF CHAN 39610601171 US57060U2336",
+      "value": 4651866.0
+    },
+    {
+      "rank": 61,
       "ticker": "ISHARES MSCI USA QUALITY FACTOR ETF",
       "value": 4567616.0
+    },
+    {
+      "rank": 62,
+      "ticker": "MicroSectors Gold Miners 3X Leveraged ETN",
+      "value": 4562251.0
+    },
+    {
+      "rank": 63,
+      "ticker": "CELESTICA INC COM NPV EXOF 959276693 CA15101Q1081",
+      "value": 4524971.0
     },
     {
       "rank": 64,
@@ -334,13 +334,13 @@
     },
     {
       "rank": 66,
-      "ticker": "GE Vernova",
-      "value": 4306260.0
+      "ticker": "PROSHARES TRUST ULTRASHORT BITCOIN ETF NEW (R/S) SPLR 979261989 US74349Y8030",
+      "value": 4338707.0
     },
     {
       "rank": 67,
-      "ticker": "BITMINE IMMERSION TECHNOLOGI",
-      "value": 4238801.0
+      "ticker": "GE Vernova",
+      "value": 4306260.0
     },
     {
       "rank": 68,
@@ -374,518 +374,513 @@
     },
     {
       "rank": 74,
-      "ticker": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": 2749236.0
-    },
-    {
-      "rank": 75,
       "ticker": "THE COCA COLA COMPANY",
       "value": 2450738.0
     },
     {
-      "rank": 76,
+      "rank": 75,
       "ticker": "ISHARES MSCI ACWI ETF",
       "value": 1598951.0
     },
     {
-      "rank": 77,
+      "rank": 76,
       "ticker": "CIENA CORP",
       "value": 1207019.0
     },
     {
-      "rank": 78,
+      "rank": 77,
       "ticker": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
       "value": 1185307.0
     },
     {
+      "rank": 78,
+      "ticker": "SNDSK CRP ORD WI",
+      "value": 869876.0
+    },
+    {
       "rank": 79,
-      "ticker": "PROSHARES TRUST ULTRASHORT BITCOIN ETF NEW (R/S) SPLR 979261989 US74349Y8030",
-      "value": 1163523.0
-    },
-    {
-      "rank": 80,
-      "ticker": "MicroSectors Gold Miners 3X Leveraged ETN",
-      "value": 1034414.0
-    },
-    {
-      "rank": 81,
       "ticker": "MICROSECTOR GOLD 3X LEVERAGE ETN",
       "value": 641900.0
     },
     {
-      "rank": 82,
+      "rank": 80,
       "ticker": "ATLANTIC INTERNATIONAL CORP Com CHAN 952798160 US81734C3043",
       "value": 401138.0
     },
     {
-      "rank": 83,
+      "rank": 81,
       "ticker": "VISIONWAVE HOLDINGS, INC. SPLR 2642186722002 US9279501053",
       "value": 257094.0
     },
     {
-      "rank": 84,
+      "rank": 82,
       "ticker": "POMDOCTOR LIMITED SPLR 2642828111002 US73181R2076",
       "value": 224388.0
     },
     {
-      "rank": 85,
+      "rank": 83,
       "ticker": "AKANDA CORP. SPLR 2641457320002 CA00971M6018",
       "value": 223791.0
     },
     {
-      "rank": 86,
+      "rank": 84,
       "ticker": "BOM MICROSECTORS FANG INN 3X LEV ETN",
       "value": 202893.0
     },
     {
-      "rank": 87,
-      "ticker": "INVESCO PHLX SEMICONDUCTOR ETF",
-      "value": 186396.0
-    },
-    {
-      "rank": 88,
+      "rank": 85,
       "ticker": "GELTEQ LIMITED",
       "value": 142082.0
     },
     {
-      "rank": 89,
+      "rank": 86,
       "ticker": "ETF OPPORTUNITIES TR T-REX 2X INVERSE TESLA SPLR 986656598 US26923N8276",
       "value": 139373.0
     },
     {
-      "rank": 90,
+      "rank": 87,
       "ticker": "K WAVE MEDIA LTD. SPLR 2642354193002 KYG531511098",
       "value": 136880.0
     },
     {
-      "rank": 91,
+      "rank": 88,
       "ticker": "THERAPIX BIOSCIENCES LTD EXOF 008464080 US80909J1025",
       "value": 127257.0
     },
     {
-      "rank": 92,
+      "rank": 89,
       "ticker": "WELLGISTICS HEALTH, INC. SPLR 2641458189002 US9495031067",
       "value": 106365.0
     },
     {
-      "rank": 93,
+      "rank": 90,
       "ticker": "TIDAL TRUST II - DEFIANCE DAILY TA SPLR 2642393352002 US88636V6781",
       "value": 104308.0
     },
     {
-      "rank": 94,
+      "rank": 91,
       "ticker": "KIDZ AI INC. SPLR 2642416406002 US1827443003",
       "value": 104076.0
     },
     {
-      "rank": 95,
+      "rank": 92,
       "ticker": "DELL TECHNOLOGIES INC CL C MRGR 006138875 US24703L1035",
       "value": 66876.0
     },
     {
-      "rank": 96,
+      "rank": 93,
       "ticker": "GRANITESHARES 2X LONG MRVL DAILY ETF",
       "value": 66380.0
     },
     {
-      "rank": 97,
+      "rank": 94,
       "ticker": "ONCONETIX INC SPLR 2642864351002 US68237Q4010",
       "value": 52699.0
     },
     {
-      "rank": 98,
+      "rank": 95,
       "ticker": "DIREXION DAILY META BULL 2X SHARES",
       "value": 52282.0
     },
     {
-      "rank": 99,
+      "rank": 96,
       "ticker": "ISHARES EXPANDED TECH-SOFTWARE SECTOR ETF",
       "value": 51077.0
     },
     {
-      "rank": 100,
+      "rank": 97,
       "ticker": "CENTRUS ENERGY CORP EXOF 39427300450 US90333E2072",
       "value": 48405.0
     },
     {
-      "rank": 101,
+      "rank": 98,
       "ticker": "WHEELER REAL ESTAT SPLR 2643329160002 US9630257130",
       "value": 47286.0
     },
     {
-      "rank": 102,
+      "rank": 99,
       "ticker": "CROCFARM LTD Usd Pubco Ord Shs MRGR 957153663 US83014E1091",
       "value": 40897.0
     },
     {
-      "rank": 103,
+      "rank": 100,
       "ticker": "PROSHARES ULTRA BLOOMBERG NA SPLR 2641897474002 US74347Y7489",
       "value": 40668.0
     },
     {
-      "rank": 104,
+      "rank": 101,
       "ticker": "LEVERAGE SHARES 1X SHRT SPCX DLY ETF",
       "value": 28106.0
     },
     {
-      "rank": 105,
+      "rank": 102,
       "ticker": "COINBASE GLOBAL INC",
       "value": 20682.0
     },
     {
-      "rank": 106,
+      "rank": 103,
       "ticker": "NEWGENIVF GROUP LIMITED SPLR 2643341557002 VGG0544E1622",
       "value": 17321.0
     },
     {
-      "rank": 107,
-      "ticker": "BRAND ENGAGEMENT NETWORK IN COM USD0.0001(PST RV SPT) SPLR 987177411 US1049321086",
-      "value": 16884.0
-    },
-    {
-      "rank": 108,
+      "rank": 104,
       "ticker": "NEW ERA HELIUM CORP. Com MRGR 968432101 US77867R1005",
       "value": 16123.0
     },
     {
-      "rank": 109,
+      "rank": 105,
       "ticker": "INLIF LIMITED SPLR 2643323035002 VGG4809B1031",
       "value": 13075.0
     },
     {
-      "rank": 110,
+      "rank": 106,
       "ticker": "SES AI CORP MRGR 008889011 KYG4R87P1144",
       "value": 12360.0
     },
     {
-      "rank": 111,
+      "rank": 107,
       "ticker": "PROSHARES TRUST ULTRAPRO SHORT DOW 30 NEW SPLR 966519406 US74347G6483",
       "value": 9429.0
     },
     {
-      "rank": 112,
+      "rank": 108,
       "ticker": "GOLDEN HEAVEN GROUP HOLDINGS LTD. SPLR 2642393107002 KYG3959D1337",
       "value": 8913.0
     },
     {
-      "rank": 113,
+      "rank": 109,
       "ticker": "SMX (SECURITY MATTERS) PUBLIC LIMI SPLR 2643106526002 IE000CNLGHH1",
       "value": 7363.0
     },
     {
-      "rank": 114,
+      "rank": 110,
       "ticker": "BEYOND MEAT INC SPLR 2642418210002 US08862E1091",
       "value": 7179.0
     },
     {
-      "rank": 115,
+      "rank": 111,
       "ticker": "LIVEWIRE GROUP INC LIVEWIRE GROUP INC MRGR 009554641 KYG010461047",
       "value": 6748.0
     },
     {
-      "rank": 116,
-      "ticker": "UNITY SOFTWARE INC",
-      "value": 4313.0
-    },
-    {
-      "rank": 117,
+      "rank": 112,
       "ticker": "ANTELOPE ENTERPRISE HOLDINGS SPLR 2641751508002 VGG041JN1487",
       "value": 3720.0
     },
     {
-      "rank": 118,
+      "rank": 113,
       "ticker": "EYEPOINT PHARMACEUTICALS INC",
       "value": 174.0
     },
     {
-      "rank": 119,
+      "rank": 114,
       "ticker": "TRUGOLF HOLDINGS INC-CL A SPLR 2642830336002 US2437335084",
       "value": -64.0
     },
     {
-      "rank": 120,
+      "rank": 115,
       "ticker": "LICHEN INTERNATIONAL LIMITED SPLR 2641684802002 KYG5479G1165",
       "value": -165.0
     },
     {
-      "rank": 121,
+      "rank": 116,
       "ticker": "NEUROSENSE THERAPEUTICS LTD",
       "value": -13598.0
     },
     {
-      "rank": 122,
+      "rank": 117,
       "ticker": "ProShares UltraShort Silver ETF",
       "value": -28726.0
     },
     {
-      "rank": 123,
+      "rank": 118,
       "ticker": "ELI LILLY & CO",
       "value": -199194.0
     },
     {
-      "rank": 124,
+      "rank": 119,
       "ticker": "NUSCALE POWER CORP CL A MRGR 009185329 KYG8377A1085",
       "value": -451712.0
     },
     {
-      "rank": 125,
+      "rank": 120,
+      "ticker": "TRADR 2X LONG SNDK DAILY ETF",
+      "value": -506006.0
+    },
+    {
+      "rank": 121,
       "ticker": "VERTIV HOLDINGS CO",
       "value": -711406.0
     },
     {
-      "rank": 126,
+      "rank": 122,
       "ticker": "ARQIT QUANTUM INC COM USD0.000004 (POST REV SPT) SPLR 964917099 KYG0567U1013",
       "value": -1265339.0
     },
     {
-      "rank": 127,
+      "rank": 123,
       "ticker": "CORNING INC",
       "value": -1440614.0
     },
     {
-      "rank": 128,
-      "ticker": "2X LONG VIX FUTURES ETF SPLR 2642159196002 US92891H6062",
-      "value": -1476549.0
+      "rank": 124,
+      "ticker": "BRAND ENGAGEMENT NETWORK IN COM USD0.0001(PST RV SPT) SPLR 987177411 US1049321086",
+      "value": -1461579.0
     },
     {
-      "rank": 129,
+      "rank": 125,
       "ticker": "DIREXION DAILY 20 YEAR PLUS DRX DLY 20+ YR TREAS BULL 3X SPLR 953438320 US25459W5408",
       "value": -2343119.0
     },
     {
-      "rank": 130,
-      "ticker": "ISHARES GOLD TRUST SPLR 007985653 US4642851053",
-      "value": -2544595.0
+      "rank": 126,
+      "ticker": "LUMENTUM HOLDINGS INC SOFF 39520207144 US46612J5074",
+      "value": -2616864.0
     },
     {
-      "rank": 131,
+      "rank": 127,
       "ticker": "TWIST BIOSCIENCE CORP",
       "value": -2654979.0
     },
     {
-      "rank": 132,
-      "ticker": "ROUNDHILL MEMORY ETF",
-      "value": -2882212.0
+      "rank": 128,
+      "ticker": "ISHARES GOLD TRUST SPLR 007985653 US4642851053",
+      "value": -2850396.0
     },
     {
-      "rank": 133,
+      "rank": 129,
+      "ticker": "LULULEMON ATHLETICA INC",
+      "value": -2877524.0
+    },
+    {
+      "rank": 130,
       "ticker": "ISHARES 20+ YEAR TREASURY BOND ETF",
       "value": -2947821.0
     },
     {
-      "rank": 134,
+      "rank": 131,
       "ticker": "DIREXION DAILY GOOGL BULL 1.5X SHARES",
       "value": -2996945.0
     },
     {
-      "rank": 135,
+      "rank": 132,
       "ticker": "SELLAS LIFE SCIENCES GROUP INC",
       "value": -3028675.0
     },
     {
-      "rank": 136,
+      "rank": 133,
+      "ticker": "LOCKHEED MARTIN CORP",
+      "value": -3218441.0
+    },
+    {
+      "rank": 134,
       "ticker": "UNITEDHEALTH GROUP INC",
       "value": -3251935.0
     },
     {
-      "rank": 137,
-      "ticker": "TRADR 2X LONG SNDK DAILY ETF",
-      "value": -3661019.0
-    },
-    {
-      "rank": 138,
+      "rank": 135,
       "ticker": "ROBINHOOD MARKETS INC",
       "value": -3817002.0
     },
     {
-      "rank": 139,
+      "rank": 136,
       "ticker": "DXN MU BUL2X ETF",
       "value": -4123159.0
     },
     {
-      "rank": 140,
+      "rank": 137,
       "ticker": "JP MORGAN EQUITY PREMIUM INCOME ETF",
       "value": -4352201.0
     },
     {
-      "rank": 141,
+      "rank": 138,
       "ticker": "APPLIED OPTOELECTRONICS INC",
       "value": -4453770.0
     },
     {
-      "rank": 142,
-      "ticker": "MICRON TECHNOLOGY INC",
-      "value": -4908010.0
+      "rank": 139,
+      "ticker": "ROUNDHILL MEMORY ETF",
+      "value": -4727181.0
     },
     {
-      "rank": 143,
+      "rank": 140,
       "ticker": "JANUS HENDERSON AAA CLO ETF",
       "value": -5015780.0
     },
     {
-      "rank": 144,
-      "ticker": "PROSHARES ULTRAPRO SHORT QQ ULTRAPRO SHORT QQQ NEW SPLR 987751298 US74347G1922",
-      "value": -5237204.0
+      "rank": 141,
+      "ticker": "2X LONG VIX FUTURES ETF SPLR 2642159196002 US92891H6062",
+      "value": -5055122.0
     },
     {
-      "rank": 145,
+      "rank": 142,
+      "ticker": "UNITY SOFTWARE INC",
+      "value": -5405986.0
+    },
+    {
+      "rank": 143,
       "ticker": "VALERO ENERGY CORP",
       "value": -5828827.0
     },
     {
-      "rank": 146,
+      "rank": 144,
       "ticker": "CAMECO CORP",
       "value": -5938432.0
     },
     {
-      "rank": 147,
-      "ticker": "FIRST SOLAR INC",
-      "value": -6335422.0
-    },
-    {
-      "rank": 148,
+      "rank": 145,
       "ticker": "RIOT BLOCKCHAIN INC CHAN 39727803954 US09074N1019",
       "value": -6624364.0
     },
     {
-      "rank": 149,
+      "rank": 146,
       "ticker": "SEALSQ CR WI ORD",
-      "value": -6733679.0
+      "value": -7281099.0
     },
     {
-      "rank": 150,
+      "rank": 147,
       "ticker": "SCHRODINGER INC",
       "value": -7452743.0
     },
     {
-      "rank": 151,
+      "rank": 148,
       "ticker": "FIGS INC CL A",
       "value": -7497812.0
     },
     {
-      "rank": 152,
+      "rank": 149,
       "ticker": "Tempus AI Inc",
       "value": -7529920.0
     },
     {
-      "rank": 153,
-      "ticker": "TEMA PHOTNCS ETF",
-      "value": -7775339.0
-    },
-    {
-      "rank": 154,
+      "rank": 150,
       "ticker": "BUNGE GLOBAL SA BUNGE GLOBAL SA EXOF 952936844 BMG169621056",
       "value": -7975190.0
     },
     {
-      "rank": 155,
+      "rank": 151,
+      "ticker": "MODEXUS SOLUTIONS ORD",
+      "value": -8110402.0
+    },
+    {
+      "rank": 152,
+      "ticker": "SCHWAB US DIVIDEND EQUITY ETF",
+      "value": -11769638.0
+    },
+    {
+      "rank": 153,
       "ticker": "FORGENT POWER SOLUTIONS INC",
       "value": -12105607.0
     },
     {
-      "rank": 156,
+      "rank": 154,
       "ticker": "SPDR GOLD SHARES ETF",
       "value": -12189491.0
     },
     {
-      "rank": 157,
-      "ticker": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD ADR",
-      "value": -13859248.0
-    },
-    {
-      "rank": 158,
-      "ticker": "INTEL CORP",
-      "value": -14363034.0
-    },
-    {
-      "rank": 159,
-      "ticker": "SCHWAB US DIVIDEND EQUITY ETF",
-      "value": -16364072.0
-    },
-    {
-      "rank": 160,
+      "rank": 155,
       "ticker": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS WI",
-      "value": -18438311.0
+      "value": -15370388.0
     },
     {
-      "rank": 161,
+      "rank": 156,
+      "ticker": "BROADCOM INC EXOF 005644980 SG9999014823",
+      "value": -17980236.0
+    },
+    {
+      "rank": 157,
       "ticker": "ROCKET LAB CORPORATION COM USD0.0001 MRGR 978814817 US7731221062",
       "value": -18557016.0
     },
     {
-      "rank": 162,
+      "rank": 158,
       "ticker": "THERMO FISHER SCIENTIFIC INC",
       "value": -19817021.0
     },
     {
-      "rank": 163,
+      "rank": 159,
+      "ticker": "PROSHARES ULTRAPRO SHORT QQ ULTRAPRO SHORT QQQ NEW SPLR 987751298 US74347G1922",
+      "value": -22060152.0
+    },
+    {
+      "rank": 160,
+      "ticker": "INTEL CORP",
+      "value": -23639593.0
+    },
+    {
+      "rank": 161,
+      "ticker": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD ADR",
+      "value": -23738902.0
+    },
+    {
+      "rank": 162,
       "ticker": "SPDR PORTFOLIO SHORT TERM CORPORATE BOND ETF",
       "value": -24917308.0
     },
     {
+      "rank": 163,
+      "ticker": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+      "value": -30496082.0
+    },
+    {
       "rank": 164,
-      "ticker": "BROADCOM INC EXOF 005644980 SG9999014823",
-      "value": -26605307.0
-    },
-    {
-      "rank": 165,
-      "ticker": "MARVELL TECHNOLOGY INC",
-      "value": -30830360.0
-    },
-    {
-      "rank": 166,
-      "ticker": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
-      "value": -31065601.0
-    },
-    {
-      "rank": 167,
       "ticker": "WALMART INC",
       "value": -32016381.0
     },
     {
+      "rank": 165,
+      "ticker": "MARVELL TECHNOLOGY INC",
+      "value": -32900681.0
+    },
+    {
+      "rank": 166,
+      "ticker": "APPLE INC",
+      "value": -35481061.0
+    },
+    {
+      "rank": 167,
+      "ticker": "DIREXION DAILY TSLA BULL 2X SHARES",
+      "value": -37755423.0
+    },
+    {
       "rank": 168,
-      "ticker": "MODERNA INC",
-      "value": -38262588.0
+      "ticker": "MICRON TECHNOLOGY INC",
+      "value": -39416332.0
     },
     {
       "rank": 169,
-      "ticker": "DIREXION DAILY TSLA BULL 2X SHARES",
-      "value": -39731434.0
+      "ticker": "MODERNA INC",
+      "value": -46484220.0
     },
     {
       "rank": 170,
-      "ticker": "APPLE INC",
-      "value": -39959777.0
+      "ticker": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
+      "value": -49095401.0
     },
     {
       "rank": 171,
-      "ticker": "CELESTICA INC COM NPV EXOF 959276693 CA15101Q1081",
-      "value": -44176183.0
+      "ticker": "BLOOM ENERGY CORP CL A",
+      "value": -68780781.0
     },
     {
       "rank": 172,
-      "ticker": "BLOOM ENERGY CORP CL A",
-      "value": -57691234.0
+      "ticker": "AMAZON.COM INC",
+      "value": -81572063.0
     },
     {
       "rank": 173,
-      "ticker": "AMAZON.COM INC",
-      "value": -83626401.0
-    },
-    {
-      "rank": 174,
       "ticker": "MERCK N CO INC",
       "value": -158643721.0
     },
     {
-      "rank": 175,
+      "rank": 174,
       "ticker": "MICROSOFT CORP",
-      "value": -216818948.0
+      "value": -208386407.0
     },
     {
-      "rank": 176,
+      "rank": 175,
       "ticker": "TESLA INC",
-      "value": -240355066.0
+      "value": -215232763.0
     }
   ]
 }
