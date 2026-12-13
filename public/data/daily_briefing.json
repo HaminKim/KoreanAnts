@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "day_of_week": "Sunday",
-  "theme_code": "THEME_WEEKEND_BUY",
+  "date": "2026-12-14",
+  "day_of_week": "Monday",
+  "theme_code": "THEME_WEEKLY_TREND",
   "meta_info": {
-    "period_days": 20,
+    "period_days": 5,
     "total_count": 5,
-    "source_desc": "최근 20일간 데이터"
+    "source_desc": "최근 5일간 데이터"
   },
   "items": [
     {
@@ -13,7 +13,7 @@
       "ticker": "NVDA",
       "name": "",
       "raw_name": "NVIDIA CORP",
-      "value": 1124208224.0,
+      "value": 354265535.0,
       "type": "NET_BUY",
       "desc_key": "매수 1위"
     },
@@ -22,34 +22,34 @@
       "ticker": "SOXL",
       "name": "",
       "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": 1109868385.0,
+      "value": 217623970.0,
       "type": "NET_BUY",
       "desc_key": "매수 2위"
     },
     {
       "rank": 3,
-      "ticker": "TQQQ",
+      "ticker": "",
       "name": "",
-      "raw_name": "PROSHARES ULTRAPRO QQQ ETF",
-      "value": 353339987.0,
+      "raw_name": "ANTHROPIC PBC CL. A O.N.",
+      "value": 102745844.0,
       "type": "NET_BUY",
       "desc_key": "매수 3위"
     },
     {
       "rank": 4,
-      "ticker": "",
-      "name": "",
-      "raw_name": "SPACE EXPLORATION TECHN-CL A",
-      "value": 314013559.0,
+      "ticker": "PANW",
+      "name": "PANW",
+      "raw_name": "PALO ALTO NETWORKS INC",
+      "value": 95492494.0,
       "type": "NET_BUY",
       "desc_key": "매수 4위"
     },
     {
       "rank": 5,
-      "ticker": "",
+      "ticker": "IVV",
       "name": "",
-      "raw_name": "ANTHROPIC PBC-CL A",
-      "value": 285374678.0,
+      "raw_name": "ISHARES CORE SP 500 ETF",
+      "value": 76260679.0,
       "type": "NET_BUY",
       "desc_key": "매수 5위"
     }
