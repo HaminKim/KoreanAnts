@@ -6232,15 +6232,15 @@
     {
       "d": "2024-01-24",
       "actual": 3.64,
-      "estimate": 3.62,
-      "surp": 0.68,
+      "estimate": 3.67,
+      "surp": -0.92,
       "revenue": null
     },
     {
       "d": "2024-04-24",
       "actual": 2.88,
-      "estimate": 2.93,
-      "surp": -1.76,
+      "estimate": 2.92,
+      "surp": -1.53,
       "revenue": null
     },
     {
@@ -6254,7 +6254,7 @@
       "d": "2024-10-23",
       "actual": 3.35,
       "estimate": 3.51,
-      "surp": -4.45,
+      "surp": -4.56,
       "revenue": null
     },
     {
@@ -6267,8 +6267,8 @@
     {
       "d": "2025-04-23",
       "actual": 3.66,
-      "estimate": 3.48,
-      "surp": 5.32,
+      "estimate": 3.46,
+      "surp": 5.72,
       "revenue": null
     },
     {
@@ -6288,15 +6288,15 @@
     {
       "d": "2026-01-28",
       "actual": 4.17,
-      "estimate": 4.12,
-      "surp": 1.27,
+      "estimate": 4.11,
+      "surp": 1.54,
       "revenue": null
     },
     {
       "d": "2026-04-29",
       "actual": 4.1,
       "estimate": 3.69,
-      "surp": 11.06,
+      "surp": 11.02,
       "revenue": null
     },
     {
@@ -22824,16 +22824,16 @@
     },
     {
       "d": "2024-08-07",
-      "actual": 0.3,
-      "estimate": 0.26,
-      "surp": 15.99,
+      "actual": 0.21,
+      "estimate": 0.15,
+      "surp": 37.33,
       "revenue": null
     },
     {
       "d": "2024-10-30",
-      "actual": 0.26,
-      "estimate": 0.26,
-      "surp": 0.38,
+      "actual": 0.17,
+      "estimate": 0.18,
+      "surp": -3.36,
       "revenue": null
     },
     {
@@ -22845,9 +22845,9 @@
     },
     {
       "d": "2025-04-30",
-      "actual": 0.44,
-      "estimate": 0.37,
-      "surp": 19.78,
+      "actual": 0.37,
+      "estimate": 0.33,
+      "surp": 13.48,
       "revenue": null
     },
     {
@@ -22866,16 +22866,16 @@
     },
     {
       "d": "2026-02-10",
-      "actual": 0.73,
-      "estimate": 0.68,
-      "surp": 6.26,
+      "actual": 0.66,
+      "estimate": 0.64,
+      "surp": 3.8,
       "revenue": null
     },
     {
       "d": "2026-04-28",
-      "actual": 0.47,
-      "estimate": 0.43,
-      "surp": 8.63,
+      "actual": 0.38,
+      "estimate": 0.39,
+      "surp": -1.98,
       "revenue": null
     },
     {
@@ -24874,23 +24874,23 @@
   "CRCL": [
     {
       "d": "2025-08-12",
-      "actual": 1.12,
-      "estimate": -0.16,
-      "surp": 813.92,
+      "actual": -4.48,
+      "estimate": -0.81,
+      "surp": -450.36,
       "revenue": null
     },
     {
       "d": "2025-11-12",
-      "actual": 0.82,
-      "estimate": 0.22,
-      "surp": 270.02,
+      "actual": 0.64,
+      "estimate": 0.18,
+      "surp": 249.0,
       "revenue": null
     },
     {
       "d": "2026-02-25",
-      "actual": 0.56,
-      "estimate": 0.25,
-      "surp": 128.92,
+      "actual": 0.43,
+      "estimate": 0.16,
+      "surp": 165.45,
       "revenue": null
     },
     {
@@ -24904,7 +24904,7 @@
       "d": "2026-08-05",
       "actual": 0.18,
       "estimate": 0.16,
-      "surp": 13.61,
+      "surp": 12.8,
       "revenue": null
     },
     {
