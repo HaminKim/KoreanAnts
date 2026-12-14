@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
-  "day_of_week": "Monday",
-  "theme_code": "THEME_WEEKLY_TREND",
+  "date": "2026-12-15",
+  "day_of_week": "Tuesday",
+  "theme_code": "THEME_PANIC_SELL",
   "meta_info": {
     "period_days": 5,
     "total_count": 5,
@@ -10,48 +10,48 @@
   "items": [
     {
       "rank": 1,
-      "ticker": "NVDA",
+      "ticker": "AMZN",
       "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 354265535.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
+      "raw_name": "AMAZON.COM INC",
+      "value": -98683599.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 1위"
     },
     {
       "rank": 2,
-      "ticker": "SOXL",
+      "ticker": "",
       "name": "",
-      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": 217623970.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
+      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+      "value": -88098999.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "",
+      "ticker": "MRVL",
       "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 102745844.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
+      "raw_name": "MARVELL TECHNOLOGY INC",
+      "value": -38173409.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 3위"
     },
     {
       "rank": 4,
-      "ticker": "PANW",
-      "name": "PANW",
-      "raw_name": "PALO ALTO NETWORKS INC",
-      "value": 95492494.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 4위"
+      "ticker": "WMT",
+      "name": "",
+      "raw_name": "WALMART INC",
+      "value": -32016381.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
     },
     {
       "rank": 5,
-      "ticker": "IVV",
+      "ticker": "PLTR",
       "name": "",
-      "raw_name": "ISHARES CORE SP 500 ETF",
-      "value": 76260679.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 5위"
+      "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
+      "value": -28671628.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 5위"
     }
   ]
 }
