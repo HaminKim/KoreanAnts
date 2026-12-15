@@ -1,57 +1,66 @@
 {
-  "date": "2026-12-15",
-  "day_of_week": "Tuesday",
-  "theme_code": "THEME_PANIC_SELL",
+  "date": "2026-12-16",
+  "day_of_week": "Wednesday",
+  "theme_code": "THEME_VS_MATCH",
   "meta_info": {
-    "period_days": 5,
-    "total_count": 5,
-    "source_desc": "최근 5일간 데이터"
+    "period_days": 10,
+    "total_count": 6,
+    "source_desc": "최근 10일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "AMZN",
+      "ticker": "NVDA",
       "name": "",
-      "raw_name": "AMAZON.COM INC",
-      "value": -98683599.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 1위"
+      "raw_name": "NVIDIA CORP",
+      "value": 554541088.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 1위"
     },
     {
       "rank": 2,
       "ticker": "",
       "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": -88098999.0,
+      "raw_name": "ANTHROPIC PBC CL. A O.N.",
+      "value": 195199907.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 2위"
+    },
+    {
+      "rank": 3,
+      "ticker": "PANW",
+      "name": "PANW",
+      "raw_name": "PALO ALTO NETWORKS INC",
+      "value": 132585027.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 3위"
+    },
+    {
+      "rank": 1,
+      "ticker": "MSFT",
+      "name": "",
+      "raw_name": "MICROSOFT CORP",
+      "value": -126166321.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 1위"
+    },
+    {
+      "rank": 2,
+      "ticker": "AMZN",
+      "name": "",
+      "raw_name": "AMAZON.COM INC",
+      "value": -113233611.0,
       "type": "NET_SELL",
       "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "MRVL",
+      "ticker": "SOXL",
       "name": "",
-      "raw_name": "MARVELL TECHNOLOGY INC",
-      "value": -38173409.0,
+      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+      "value": -73639943.0,
       "type": "NET_SELL",
       "desc_key": "매도 3위"
-    },
-    {
-      "rank": 4,
-      "ticker": "WMT",
-      "name": "",
-      "raw_name": "WALMART INC",
-      "value": -32016381.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 4위"
-    },
-    {
-      "rank": 5,
-      "ticker": "PLTR",
-      "name": "",
-      "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
-      "value": -28671628.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 5위"
     }
   ]
 }
