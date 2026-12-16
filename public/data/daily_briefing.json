@@ -1,40 +1,13 @@
 {
-  "date": "2026-12-16",
-  "day_of_week": "Wednesday",
-  "theme_code": "THEME_VS_MATCH",
+  "date": "2026-12-17",
+  "day_of_week": "Thursday",
+  "theme_code": "THEME_MID_SELL",
   "meta_info": {
     "period_days": 10,
-    "total_count": 6,
+    "total_count": 5,
     "source_desc": "최근 10일간 데이터"
   },
   "items": [
-    {
-      "rank": 1,
-      "ticker": "NVDA",
-      "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 554541088.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
-    },
-    {
-      "rank": 2,
-      "ticker": "",
-      "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 195199907.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
-    },
-    {
-      "rank": 3,
-      "ticker": "PANW",
-      "name": "PANW",
-      "raw_name": "PALO ALTO NETWORKS INC",
-      "value": 132585027.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
-    },
     {
       "rank": 1,
       "ticker": "MSFT",
@@ -61,6 +34,24 @@
       "value": -73639943.0,
       "type": "NET_SELL",
       "desc_key": "매도 3위"
+    },
+    {
+      "rank": 4,
+      "ticker": "IONQ",
+      "name": "",
+      "raw_name": "IONQ INC. CL.A DL- 0001",
+      "value": -33183360.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
+    },
+    {
+      "rank": 5,
+      "ticker": "WMT",
+      "name": "",
+      "raw_name": "WALMART INC",
+      "value": -32016381.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 5위"
     }
   ]
 }
