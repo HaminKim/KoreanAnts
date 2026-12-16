@@ -19885,13 +19885,6 @@
   ],
   "HEI": [
     {
-      "d": "2023-12-18",
-      "actual": 0.74,
-      "estimate": 0.69,
-      "surp": 7.71,
-      "revenue": null
-    },
-    {
       "d": "2024-02-26",
       "actual": 0.82,
       "estimate": 0.73,
@@ -19966,6 +19959,13 @@
       "actual": 1.67,
       "estimate": 1.51,
       "surp": 10.59,
+      "revenue": null
+    },
+    {
+      "d": "2026-12-15",
+      "actual": 1.77,
+      "estimate": 1.64,
+      "surp": 7.61,
       "revenue": null
     }
   ],
