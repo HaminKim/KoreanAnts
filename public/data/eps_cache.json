@@ -173,13 +173,6 @@
   ],
   "FCEL": [
     {
-      "d": "2023-12-19",
-      "actual": -2.35,
-      "estimate": -2.51,
-      "surp": 6.4,
-      "revenue": null
-    },
-    {
       "d": "2024-03-07",
       "actual": -1.25,
       "estimate": -2.15,
@@ -254,6 +247,13 @@
       "actual": -0.64,
       "estimate": -0.39,
       "surp": -62.22,
+      "revenue": null
+    },
+    {
+      "d": "2026-12-17",
+      "actual": -0.58,
+      "estimate": -0.37,
+      "surp": -58.64,
       "revenue": null
     }
   ],
@@ -29573,28 +29573,28 @@
       "d": "2024-01-31",
       "actual": 0.73,
       "estimate": 0.63,
-      "surp": 16.75,
+      "surp": 16.53,
       "revenue": null
     },
     {
       "d": "2024-04-24",
       "actual": 0.89,
-      "estimate": 0.63,
-      "surp": 41.87,
+      "estimate": 0.61,
+      "surp": 45.9,
       "revenue": null
     },
     {
       "d": "2024-08-01",
       "actual": 0.66,
-      "estimate": 0.61,
-      "surp": 8.2,
+      "estimate": 0.6,
+      "surp": 9.29,
       "revenue": null
     },
     {
       "d": "2024-10-31",
       "actual": 0.77,
-      "estimate": 0.65,
-      "surp": 19.01,
+      "estimate": 0.58,
+      "surp": 32.76,
       "revenue": null
     },
     {

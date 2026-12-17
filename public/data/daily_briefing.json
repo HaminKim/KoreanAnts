@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-17",
-  "day_of_week": "Thursday",
-  "theme_code": "THEME_MID_SELL",
+  "date": "2026-12-18",
+  "day_of_week": "Friday",
+  "theme_code": "THEME_HOT_FRIDAY",
   "meta_info": {
-    "period_days": 10,
+    "period_days": 5,
     "total_count": 5,
-    "source_desc": "최근 10일간 데이터"
+    "source_desc": "최근 5일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "AMZN",
+      "ticker": "NVDA",
       "name": "",
-      "raw_name": "AMAZON.COM INC",
-      "value": -138623909.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 1위"
+      "raw_name": "NVIDIA CORP",
+      "value": 179516284.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 1위"
     },
     {
       "rank": 2,
-      "ticker": "MSFT",
+      "ticker": "",
       "name": "",
-      "raw_name": "MICROSOFT CORP",
-      "value": -126414770.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 2위"
+      "raw_name": "ANTHROPIC PBC CL. A O.N.",
+      "value": 90824415.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 2위"
     },
     {
       "rank": 3,
-      "ticker": "TMO",
-      "name": "TMO",
-      "raw_name": "THERMO FISHER SCIENTIFIC INC",
-      "value": -40588682.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 3위"
+      "ticker": "SOXL",
+      "name": "",
+      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+      "value": 73118338.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 3위"
     },
     {
       "rank": 4,
-      "ticker": "WMT",
+      "ticker": "TQQQ",
       "name": "",
-      "raw_name": "WALMART INC",
-      "value": -32016381.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 4위"
+      "raw_name": "PROSHARES ULTRAPRO QQQ ETF",
+      "value": 70452581.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 4위"
     },
     {
       "rank": 5,
-      "ticker": "PLTR",
+      "ticker": "VOO",
       "name": "",
-      "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
-      "value": -31356200.0,
-      "type": "NET_SELL",
-      "desc_key": "매도 5위"
+      "raw_name": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
+      "value": 45231438.0,
+      "type": "NET_BUY",
+      "desc_key": "매수 5위"
     }
   ]
 }
