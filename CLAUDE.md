@@ -3,6 +3,9 @@
 한국 개인투자자(서학개미) 미국주식 매매 흐름 + 미국 매크로 지표 사이트. Next.js 16 (App Router) + Vercel 배포.
 GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 커밋하지 말 것). 사용자와는 한국어(해요체)로 대화.
 
+## "리앤트" = 전체 점검 (2026-12-17, 사용자 요청)
+사용자가 "리앤트" 라고 하면 `.claude/skills/reant-review/SKILL.md` 체크리스트대로 사이트 전체를 꼼꼼히 검토하고 결과를 `docs/reviews/YYYY-MM-DD.md` 에 기록.
+
 ## 브랜치·배포
 - 배포는 하루 2번 예약 (2026-10-31, Vercel Deployment Storage 10GB 초과 대응): `main` 에 푸시해도 바로 배포 안 됨. `scripts/vercel-ignore.sh` 가 `chore(deploy)` 커밋과 메시지에 `[deploy]` 가 있는 커밋만 빌드하고, `.github/workflows/deploy-daily.yml` 이 07:55·00:30 KST 에 빈 `chore(deploy)` 커밋으로 쌓인 변경을 배포 (2026-12-02 10:30 → 07:55). 급하면 커밋 메시지에 `[deploy]` 또는 deploy-daily 수동 실행.
   - 예외 (2026-11-18, 사용자 요청: 개미 심리를 아침 8:50 전에 보고 싶음): `daily-sync.yml` 이 Seibro 새 날짜를 받은 실행은 JSON 커밋에 `[deploy]` 를 붙여 바로 배포. (2026-11-28 변경, 사용자 요청: 오전 8시 전 반영) Seibro 는 자정에 올린다고 함(사용자. 다만 2026-11 로그상 02~03시 조회는 빈 결과) → 00:07·03:07·04:47·06:27 예약 실행, 00~07시에 시작한 실행은 못 받으면 10분마다 재시도하며 대기(시작 후 5시간 또는 07:45 까지) (GitHub 이 예약 실행을 자주 빼먹어서 하나만 걸려도 되게). 실행은 concurrency 로 하나씩. 매크로 리뉴얼은 `renewal` 브랜치로 시작했지만 지금은 `main` 과 같은 커밋으로 맞춰 운영 중 (main 푸시 후 `git push origin main:renewal` 로 동기화).
