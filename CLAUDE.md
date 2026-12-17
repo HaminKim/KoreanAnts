@@ -75,7 +75,10 @@ GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 
 
 ## 매매 흐름 데이터 파이프라인
 - `scraper/` (구 reant_streamlit 레포를 subtree 로 통합) 가 Seibro(예탁결제원)를 Selenium 으로 스크랩
-- **2026-12-16 부터 Seibro 가 해외 IP 차단** ('SERVICE NOTICE … Access Restrictions for Overseas IP Addresses') → GitHub 러너(미국)에서는 수집 불가. 한국 IP 에서 `py scraper/downloader.py YYYYMMDD` 로 받아 `scraper/data/` 에 커밋. 이때 daily-sync 는 자기가 받은 게 없으면 combine 을 건너뛰므로 로컬에서 `combine_data.py`·`clean_and_enrich.py` (Windows 는 `PYTHONIOENCODING=utf-8`) 후 `processed/all_data_clean.csv` 까지 커밋 → daily-sync 수동 실행 → deploy-daily
+- **2026-12-16 부터 Seibro 가 해외 IP 차단** ('SERVICE NOTICE … Access Restrictions for Overseas IP Addresses') → daily-sync 가 집 공유기(TP-Link) OpenVPN 서버로 붙어 seibro.or.kr 만 집 IP 로 접속 (2026-12-17, 사용자가 PC 상시 가동 불가)
+  - Secret `OVPN_CONFIG` = 공유기에서 내보낸 .ovpn + `route-nopull`·`tls-cipher DEFAULT:@SECLEVEL=1`(공유기 인증서 1024비트) 등. remote 는 TP-Link DDNS. 공개 레포라 로그에서 집 IP 가림
+  - 'Connect home VPN' 단계 경고 = 공유기 꺼짐·OpenVPN 꺼짐·DDNS 문제. 공유기 인증서를 다시 만들면 .ovpn 다시 내보내 Secret 갱신
+  - 수동 실행 `gh workflow run daily-sync.yml -f ymd=YYYYMMDD` 로 특정 날짜 받기. 급하면 한국 IP PC 에서 `py scraper/downloader.py YYYYMMDD` → 이때 daily-sync 는 자기가 받은 게 없으면 combine 을 건너뛰므로 로컬에서 `combine_data.py`·`clean_and_enrich.py` (Windows 는 `PYTHONIOENCODING=utf-8`) 후 CSV 까지 커밋
 - `.github/workflows/daily-sync.yml` 이 하루 여러 번: 누락일 탐지(`scraper/find_missing_days.py`) → 날짜별 다운로드 → `combine_data.py` → `clean_and_enrich.py` → `public/data/**` JSON 재생성·커밋
 - flow·개미지수 날짜 = Seibro 날짜 → 미국 거래일 (`scripts/us_calendar.py`, 2026-11-11 Seibro 실측으로 확정. 평소엔 −2 평일과 같음)
   - Seibro 날짜 D = 미국 결제일(T+1) 다음 평일. 한국 공휴일에도 데이터 있음 → 수집에서 건너뛰지 않음
