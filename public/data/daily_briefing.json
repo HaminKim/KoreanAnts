@@ -10,46 +10,46 @@
   "items": [
     {
       "rank": 1,
-      "ticker": "MSFT",
+      "ticker": "AMZN",
       "name": "",
-      "raw_name": "MICROSOFT CORP",
-      "value": -126166321.0,
+      "raw_name": "AMAZON.COM INC",
+      "value": -138623909.0,
       "type": "NET_SELL",
       "desc_key": "매도 1위"
     },
     {
       "rank": 2,
-      "ticker": "AMZN",
+      "ticker": "MSFT",
       "name": "",
-      "raw_name": "AMAZON.COM INC",
-      "value": -113233611.0,
+      "raw_name": "MICROSOFT CORP",
+      "value": -126414770.0,
       "type": "NET_SELL",
       "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "SOXL",
-      "name": "",
-      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-      "value": -73639943.0,
+      "ticker": "TMO",
+      "name": "TMO",
+      "raw_name": "THERMO FISHER SCIENTIFIC INC",
+      "value": -40588682.0,
       "type": "NET_SELL",
       "desc_key": "매도 3위"
     },
     {
       "rank": 4,
-      "ticker": "IONQ",
+      "ticker": "WMT",
       "name": "",
-      "raw_name": "IONQ INC. CL.A DL- 0001",
-      "value": -33183360.0,
+      "raw_name": "WALMART INC",
+      "value": -32016381.0,
       "type": "NET_SELL",
       "desc_key": "매도 4위"
     },
     {
       "rank": 5,
-      "ticker": "WMT",
+      "ticker": "PLTR",
       "name": "",
-      "raw_name": "WALMART INC",
-      "value": -32016381.0,
+      "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
+      "value": -31356200.0,
       "type": "NET_SELL",
       "desc_key": "매도 5위"
     }
