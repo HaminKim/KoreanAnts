@@ -66,6 +66,38 @@ jobs:
       # scraper/find_missing_days.py + scraper/downloader.py 참고.
       #   - downloader.py 종료코드: 0=저장, 2=데이터없음(정상), 1=기술적 실패
       # ------------------------------------------------------------------
+      # Seibro 가 2026-12-16 부터 해외 IP 를 막음 → 집 공유기 OpenVPN 을 거쳐 Seibro 만 한국 IP 로.
+      # (route-nopull + seibro.or.kr 주소만 route 추가. 공개 레포라 로그에 집 IP 가 안 남게 가림)
+      - name: Connect home VPN (Seibro only)
+        id: vpn
+        env:
+          OVPN_CONFIG: ${{ secrets.OVPN_CONFIG }}
+        run: |
+          if [ -z "$OVPN_CONFIG" ]; then echo "OVPN_CONFIG 없음 — VPN 없이 진행"; exit 0; fi
+          HOST=$(printf '%s\n' "$OVPN_CONFIG" | awk '/^remote /{print $2; exit}')
+          for ip in $(getent ahostsv4 "$HOST" | awk '{print $1}' | sort -u); do echo "::add-mask::$ip"; done
+          sudo apt-get install -y -qq openvpn >/dev/null
+          printf '%s\n' "$OVPN_CONFIG" > "$RUNNER_TEMP/home.ovpn"
+          for ip in $(getent ahostsv4 seibro.or.kr | awk '{print $1}' | sort -u); do
+            echo "route $ip 255.255.255.255" >> "$RUNNER_TEMP/home.ovpn"
+          done
+          sudo openvpn --config "$RUNNER_TEMP/home.ovpn" --daemon --log "$RUNNER_TEMP/ovpn.log" --writepid "$RUNNER_TEMP/ovpn.pid"
+          ok=0
+          for i in $(seq 1 45); do
+            if sudo grep -q "Initialization Sequence Completed" "$RUNNER_TEMP/ovpn.log" 2>/dev/null; then ok=1; break; fi
+            sleep 2
+          done
+          sudo grep -iE "Initialization|error|fail|TLS|AUTH|VERIFY" "$RUNNER_TEMP/ovpn.log" | sed -E 's/[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+/x.x.x.x/g' | tail -n 15 || true
+          if [ "$ok" = 1 ]; then
+            if curl -s -m 30 "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921" | grep -q "Overseas IP"; then
+              echo "::warning::집 VPN 은 붙었지만 Seibro 가 여전히 해외 IP 로 봄"
+            else
+              echo "✅ 집 VPN 연결 — Seibro 한국 IP 로 접속"
+            fi
+          else
+            echo "::warning::집 VPN 연결 실패 (공유기 꺼짐·집 IP/DDNS·OpenVPN 설정 확인)"
+          fi
+
       - name: Download missing days (Seibro)
         id: dl
         shell: bash
@@ -126,6 +158,11 @@ jobs:
           echo "요약: 저장 $downloaded 건, 기술적 실패 $hard_fail"
           echo "downloaded=$downloaded" >> "$GITHUB_OUTPUT"
           echo "hard_fail=$hard_fail"   >> "$GITHUB_OUTPUT"
+
+      - name: Disconnect home VPN
+        if: always()
+        run: |
+          [ -f "$RUNNER_TEMP/ovpn.pid" ] && sudo kill "$(sudo cat "$RUNNER_TEMP/ovpn.pid")" 2>/dev/null || true
 
       - name: Combine data
         if: steps.dl.outputs.downloaded != '0'
