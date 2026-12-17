@@ -25,7 +25,12 @@ on:
 
     # 5. 15:30 KST (UTC 06:30) -> 한국장 마감 (KR Market Close)
     - cron: "30 6 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      ymd:
+        description: "Seibro 날짜 직접 받기 (YYYYMMDD, 여러 개는 공백). 비우면 누락일 자동 탐지"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -89,10 +94,13 @@ jobs:
           done
           sudo grep -iE "Initialization|error|fail|TLS|AUTH|VERIFY" "$RUNNER_TEMP/ovpn.log" | sed -E 's/[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+/x.x.x.x/g' | tail -n 15 || true
           if [ "$ok" = 1 ]; then
-            if curl -s -m 30 "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921" | grep -q "Overseas IP"; then
+            PAGE=$(curl -s -m 30 "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921" || true)
+            if echo "$PAGE" | grep -q "Overseas IP"; then
               echo "::warning::집 VPN 은 붙었지만 Seibro 가 여전히 해외 IP 로 봄"
+            elif echo "$PAGE" | grep -q "websquare"; then
+              echo "✅ 집 VPN 연결 — Seibro 정상 페이지 확인 (한국 IP)"
             else
-              echo "✅ 집 VPN 연결 — Seibro 한국 IP 로 접속"
+              echo "::warning::집 VPN 연결됐지만 Seibro 응답이 비었음"
             fi
           else
             echo "::warning::집 VPN 연결 실패 (공유기 꺼짐·집 IP/DDNS·OpenVPN 설정 확인)"
@@ -104,7 +112,8 @@ jobs:
         run: |
           set -euo pipefail
 
-          TARGETS="$(python scraper/find_missing_days.py)"
+          TARGETS="${{ github.event.inputs.ymd }}"
+          [ -z "$TARGETS" ] && TARGETS="$(python scraper/find_missing_days.py)"
 
           if [ -z "$TARGETS" ]; then
             echo "✅ 받을 날짜 없음 — 종료"
