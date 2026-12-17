@@ -83,16 +83,29 @@ def _new_driver():
     return driver
 
 
+def _dump_page(driver, step):
+    """실패 원인 확인용: 어느 단계에서 어떤 페이지를 보고 있었는지 로그에 남김
+    (해외 IP 차단·점검 페이지 등은 여기서 드러남)."""
+    try:
+        body = driver.execute_script("return document.body ? document.body.innerText : ''") or ""
+        print(f"  🔎 실패 단계: {step} | title={driver.title!r} | url={driver.current_url}")
+        print("  🔎 본문 앞부분: " + " ".join(body.split())[:300])
+    except Exception as e:
+        print(f"  🔎 페이지 확인 불가 ({step}): {e.__class__.__name__}")
+
+
 def scrape_once(ymd):
     """1회 시도. 성공 시 [(name, buy, sell), ...] 반환, 데이터가 비어 있으면 [] 반환.
     네트워크/셀레늄 오류는 예외를 그대로 올려서 상위 재시도 루프가 처리하게 한다."""
     driver = _new_driver()
+    step = "페이지 열기"
     try:
         driver.get(URL)
         wait = WebDriverWait(driver, 20)
         wait.until(EC.presence_of_element_located((By.TAG_NAME, "body")))
         time.sleep(2)
 
+        step = "조건 선택"
         click_safe(driver, wait, '//*[@id="a1_radio1_input_0"]')
         click_safe(driver, wait, '//*[@id="area_radio_2_input_2"]')
         click_safe(driver, wait, '//*[@id="area_radio_input_1"]')
@@ -100,7 +113,9 @@ def scrape_once(ymd):
         set_date_js(driver, "sd1_inputCalendar1_input", ymd)
         set_date_js(driver, "sd1_inputCalendar2_input", ymd)
 
+        step = "조회 버튼"
         click_safe(driver, wait, '//*[@id="image2"]')
+        step = "결과 읽기"
 
         # 고정 sleep 대신 결과 그리드가 채워질 때까지 폴링.
         # 행 수가 2회 연속 같고 MIN_VALID_ROWS 이상이면 렌더 완료로 본다.
@@ -130,6 +145,9 @@ def scrape_once(ymd):
                 continue
             data.append((name, buy, sell))
         return data
+    except (WebDriverException, TimeoutException):
+        _dump_page(driver, step)
+        raise
     finally:
         try:
             driver.quit()
