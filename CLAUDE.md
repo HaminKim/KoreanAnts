@@ -75,6 +75,7 @@ GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 
 
 ## 매매 흐름 데이터 파이프라인
 - `scraper/` (구 reant_streamlit 레포를 subtree 로 통합) 가 Seibro(예탁결제원)를 Selenium 으로 스크랩
+- **2026-12-16 부터 Seibro 가 해외 IP 차단** ('SERVICE NOTICE … Access Restrictions for Overseas IP Addresses') → GitHub 러너(미국)에서는 수집 불가. 한국 IP 에서 `py scraper/downloader.py YYYYMMDD` 로 받아 `scraper/data/` 에 커밋. 이때 daily-sync 는 자기가 받은 게 없으면 combine 을 건너뛰므로 로컬에서 `combine_data.py`·`clean_and_enrich.py` (Windows 는 `PYTHONIOENCODING=utf-8`) 후 `processed/all_data_clean.csv` 까지 커밋 → daily-sync 수동 실행 → deploy-daily
 - `.github/workflows/daily-sync.yml` 이 하루 여러 번: 누락일 탐지(`scraper/find_missing_days.py`) → 날짜별 다운로드 → `combine_data.py` → `clean_and_enrich.py` → `public/data/**` JSON 재생성·커밋
 - flow·개미지수 날짜 = Seibro 날짜 → 미국 거래일 (`scripts/us_calendar.py`, 2026-11-11 Seibro 실측으로 확정. 평소엔 −2 평일과 같음)
   - Seibro 날짜 D = 미국 결제일(T+1) 다음 평일. 한국 공휴일에도 데이터 있음 → 수집에서 건너뛰지 않음
