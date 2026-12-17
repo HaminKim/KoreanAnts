@@ -80,6 +80,7 @@ jobs:
         run: |
           if [ -z "$OVPN_CONFIG" ]; then echo "OVPN_CONFIG 없음 — VPN 없이 진행"; exit 0; fi
           HOST=$(printf '%s\n' "$OVPN_CONFIG" | awk '/^remote /{print $2; exit}')
+          echo "::add-mask::$HOST"
           for ip in $(getent ahostsv4 "$HOST" | awk '{print $1}' | sort -u); do echo "::add-mask::$ip"; done
           sudo apt-get install -y -qq openvpn >/dev/null
           printf '%s\n' "$OVPN_CONFIG" > "$RUNNER_TEMP/home.ovpn"
@@ -92,7 +93,7 @@ jobs:
             if sudo grep -q "Initialization Sequence Completed" "$RUNNER_TEMP/ovpn.log" 2>/dev/null; then ok=1; break; fi
             sleep 2
           done
-          sudo grep -iE "Initialization|error|fail|TLS|AUTH|VERIFY" "$RUNNER_TEMP/ovpn.log" | sed -E 's/[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+/x.x.x.x/g' | tail -n 15 || true
+          sudo grep -iE "Initialization|error|fail|TLS|AUTH|VERIFY" "$RUNNER_TEMP/ovpn.log" | sed -E -e 's/[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+/x.x.x.x/g' -e "s/$HOST/(집 주소)/g" | tail -n 15 || true
           if [ "$ok" = 1 ]; then
             PAGE=$(curl -s -m 30 "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921" || true)
             if echo "$PAGE" | grep -q "Overseas IP"; then
