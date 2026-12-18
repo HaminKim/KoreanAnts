@@ -48,6 +48,7 @@ OUT_DIR = ROOT / "public" / "data" / "house" / "local"
 RAW_DIR = ROOT / "processed" / "house" / "raw" / "trades"
 MIX = ROOT / "processed" / "house" / "kikmix.csv"
 SINCE = "200601"   # 실거래 신고제 시작 (그 전 거래 자료는 없음)
+MAX_FAILS = 12         # 연달아 이만큼 실패하면 국토부 서버에 접속이 안 되는 것으로 보고 중단 (2026-12-18: 387건 타임아웃에 3시간)
 REFETCH = 3            # 늦은 신고·해지 반영: 최근 몇 달은 매번 다시 받음
 AREA_MIN, AREA_MAX = 75, 95
 WIN = 6                # 비율 계산 창 (개월)
@@ -271,6 +272,8 @@ def update_raw(sggs, budget):
     log(f"  · 받을 (시군구·달) {len(jobs):,}개 · 호출 한도 {budget.left:,}")
     got = defaultdict(dict)
     stop = False
+    down = False
+    fails = 0
 
     def work(job):
         if stop:
@@ -288,11 +291,16 @@ def update_raw(sggs, budget):
                     stop = True
                 else:
                     log(f"  ! {s} {ym}: {res}")
+                    fails += 1
+                    if fails >= MAX_FAILS and not stop:
+                        stop = down = True
+                        log(f"  ✗ 연속 {fails}건 실패 — 중단, 저장된 실거래로 계산")
                 continue
             if res is None:
                 continue
             got[s][ym] = res
             done += 1
+            fails = 0
             if done % 500 == 0:
                 log(f"    … {done:,}/{len(jobs):,}")
     for s, mm in got.items():
@@ -306,7 +314,7 @@ def update_raw(sggs, budget):
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     man_path.write_text(json.dumps(man, separators=(",", ":")), encoding="utf-8")
     left = len(jobs) - done
-    log(f"  ✅ 받음 {done:,} · 남음 {left:,}{' (호출 한도 — 다음 실행 때 이어서)' if stop else ''}")
+    log(f"  ✅ 받음 {done:,} · 남음 {left:,}{' (접속 실패 — 다음 실행 때 다시)' if down else ' (호출 한도 — 다음 실행 때 이어서)' if stop else ''}")
     return man
 
 

@@ -13,6 +13,7 @@ GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 
   - 뉴욕 16:15 전에 받은 오늘 시세는 종가로 안 넣음 (`scripts/price_utils.py` `drop_unclosed`, 한국 종목은 15:45 KST). 야후 마지막 날 종가가 절반 넘게 비면 그 날 제외
   - `health-check.yml` 07:20·07:45 KST `--morning`: 종목 주가(AAPL·MSFT·NVDA flow)·S&P/나스닥(landing)이 마지막 미국 거래일까지 있는지 → 없으면 해당 작업 재실행 → deploy-daily 실행. 문제 있을 때만 메일
   - 개미 선(Seibro)은 구조적으로 미국 거래일보다 늦음: 미국 T일 → Seibro T+2 영업일 → 그 다음 날 새벽 수집 (예: 미국 12-01 → 12-04 새벽)
+  - (2026-12-18) 새 미국 종가가 처음 들어온 daily-sync 커밋(AAPL 마지막 날짜가 늘어남)은 `[deploy]` 로 바로 배포. macro-sync 는 매크로·랜딩을 부동산보다 먼저 커밋 (국토부 접속 불가로 3시간 묶였던 일). 국토부는 연속 12건 실패하면 중단
 - 매일 점검 (2026-11-08, 사용자 요청): `.github/workflows/health-check.yml` 이 11:00 KST 에 `scripts/health/check.py` 실행 → 작업 3개 결과·데이터 신선도·사이트 반영 점검, 문제 있으면 해당 작업 1번 재실행(+예약 배포) 후 Gmail 로 보고. Secrets `GMAIL_USER`·`GMAIL_APP_PASSWORD`(·`MAIL_TO`). 로컬 시험 `py scripts/health/check.py --dry-run`
 - 커밋 메시지 형식: `feat(macro): ...`, `chore(data): ...` 처럼 영역 접두어 + 한국어 설명.
 - 로컬(Windows)에서는 `python` 이 스토어 바로가기라 동작하지 않음 → `py` 사용.
@@ -80,6 +81,7 @@ GitHub `HaminKim/KoreanAnts` (**공개 레포** — 비밀값·개인 정보는 
   - 'Connect home VPN' 단계 경고 = 공유기 꺼짐·OpenVPN 꺼짐·DDNS 문제. 공유기 인증서를 다시 만들면 .ovpn 다시 내보내 Secret 갱신
   - 수동 실행 `gh workflow run daily-sync.yml -f ymd=YYYYMMDD` 로 특정 날짜 받기. 급하면 한국 IP PC 에서 `py scraper/downloader.py YYYYMMDD` → 이때 daily-sync 는 자기가 받은 게 없으면 combine 을 건너뛰므로 로컬에서 `combine_data.py`·`clean_and_enrich.py` (Windows 는 `PYTHONIOENCODING=utf-8`) 후 CSV 까지 커밋
 - `.github/workflows/daily-sync.yml` 이 하루 여러 번: 누락일 탐지(`scraper/find_missing_days.py`) → 날짜별 다운로드 → `combine_data.py` → `clean_and_enrich.py` → `public/data/**` JSON 재생성·커밋
+- Seibro 는 올리는 도중에 50종목이 다 있어도 값이 틀릴 수 있음 (2026-12-04 매수 0.23억, 실제 7.07억 달러) → `downloader.py` 가 하루 합계가 최근 20일 중앙값의 10% 미만이면 저장하지 않고 다음에 다시 받음
 - flow·개미지수 날짜 = Seibro 날짜 → 미국 거래일 (`scripts/us_calendar.py`, 2026-11-11 Seibro 실측으로 확정. 평소엔 −2 평일과 같음)
   - Seibro 날짜 D = 미국 결제일(T+1) 다음 평일. 한국 공휴일에도 데이터 있음 → 수집에서 건너뛰지 않음
   - 미국 결제 휴일(증시 휴장일 + 콜럼버스·재향군인의 날) 다음 평일은 Seibro '데이터 없음' → 받지 않고, 예전 파일의 몇 종목·0 근처 값은 버림

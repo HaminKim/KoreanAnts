@@ -291,7 +291,12 @@ jobs:
           # 커밋 — Seibro 새 날짜를 받은 실행이면 [deploy] 를 붙여 바로 배포
           # (평소엔 deploy-daily.yml 이 몰아서 배포. 새 날짜는 하루 1번이라 배포 수 부담 적음)
           MSG="chore(data): update daily JSONs & Sector & Briefing"
-          if [ "${DOWNLOADED:-0}" -gt 0 ] 2>/dev/null; then
+          # 새 미국 종가가 처음 들어온 커밋도 바로 배포 (거래일마다 1번, 아침 8시 전 반영. 2026-12-18)
+          last_close() { python -c 'import json,sys; print(json.load(sys.stdin)["data"][-1]["date"])' 2>/dev/null || true; }
+          OLD_CLOSE="$(git show HEAD:public/data/flow/AAPL_all.json 2>/dev/null | last_close)"
+          NEW_CLOSE="$(last_close < public/data/flow/AAPL_all.json)"
+          echo "AAPL 마지막 종가: $OLD_CLOSE → $NEW_CLOSE"
+          if [ "${DOWNLOADED:-0}" -gt 0 ] 2>/dev/null || [[ "$NEW_CLOSE" > "$OLD_CLOSE" ]]; then
             MSG="$MSG [deploy]"
           fi
           git commit -m "$MSG"

@@ -1,4 +1,6 @@
 from pathlib import Path
+import csv
+import statistics
 import sys
 import io
 import time
@@ -39,6 +41,9 @@ RETRY_BACKOFF_SEC = 8
 # Seibro 해외주식 보고서는 상위 ~50종목. 이보다 적게 잡히면
 # 그리드가 덜 그려진 상태에서 긁힌 '부분 스크랩'으로 보고 재시도한다.
 MIN_VALID_ROWS = 10
+# 하루 합계(매수+매도)가 최근 중앙값의 이 비율보다 작으면 Seibro 가 아직 집계를 올리는 중인 것으로 보고
+# 저장하지 않음 (2026-12-04: 50종목이 다 있는데 합계가 평소의 2% 였음. 증시 특별 휴장 뒤 2025-01-13 은 14%)
+MIN_TOTAL_RATIO = 0.10
 # 조회 버튼 클릭 후 결과 그리드가 채워질 때까지 최대 대기(초)
 RESULT_WAIT_SEC = 30
 
@@ -180,6 +185,35 @@ def scrape_with_retry(ymd):
     raise RuntimeError(f"{ymd}: {SCRAPE_RETRIES}회 재시도 후에도 실패 ({last_err})")
 
 
+def _num(s):
+    try:
+        return float(str(s).replace(",", "").strip() or 0)
+    except ValueError:
+        return 0.0
+
+
+def looks_incomplete(ymd, data):
+    """하루 합계가 최근 20일 중앙값보다 터무니없이 작은지 (집계 도중 값 걸러내기)"""
+    src = BASE / "processed" / "all_data_clean.csv"
+    if not src.exists():
+        return False
+    day = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:]}"
+    totals = {}
+    with open(src, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["날짜"] < day:
+                totals[r["날짜"]] = totals.get(r["날짜"], 0) + _num(r["매수"]) + _num(r["매도"])
+    recent = [totals[d] for d in sorted(totals)[-20:]]
+    if len(recent) < 10:
+        return False
+    total = sum(_num(b) + _num(s) for _, b, s in data)
+    usual = statistics.median(recent)
+    if total >= usual * MIN_TOTAL_RATIO:
+        return False
+    print(f"⚠️ {ymd} 합계 {total / 1e6:,.1f}M 달러 — 최근 중앙값 {usual / 1e6:,.0f}M 의 {total / usual:.1%}")
+    return True
+
+
 def save(ymd, data):
     html = "<table><thead><tr><th>종목명</th><th>매수</th><th>매도</th></tr></thead><tbody>"
     for name, buy, sell in data:
@@ -207,6 +241,10 @@ def main():
 
     if not data:
         print(f"↷ {ymd} 데이터 없음 (휴장일 또는 아직 미공시) — 다음 실행에서 재시도")
+        sys.exit(EXIT_NO_DATA)
+
+    if looks_incomplete(ymd, data):
+        print(f"↷ {ymd} 집계 중인 값으로 보여 저장 안 함 — 다음 실행에서 재시도")
         sys.exit(EXIT_NO_DATA)
 
     save(ymd, data)
