@@ -191,14 +191,14 @@
       "actual": -1.75,
       "estimate": -1.38,
       "surp": -26.43,
-      "revenue": 0.047
+      "revenue": null
     },
     {
       "d": "2025-09-09",
       "actual": -1.02,
       "estimate": -1.63,
       "surp": 37.48,
-      "revenue": 0.047
+      "revenue": 0.055
     },
     {
       "d": "2025-12-18",
@@ -226,7 +226,7 @@
       "actual": -0.58,
       "estimate": -0.37,
       "surp": -58.64,
-      "revenue": null
+      "revenue": 0.053
     }
   ],
   "GFI": [
@@ -10054,14 +10054,14 @@
       "actual": 1.91,
       "estimate": 1.59,
       "surp": 19.75,
-      "revenue": 11.315
+      "revenue": null
     },
     {
       "d": "2025-09-23",
       "actual": 3.03,
       "estimate": 2.86,
       "surp": 5.94,
-      "revenue": 11.315
+      "revenue": 13.643
     },
     {
       "d": "2025-12-17",
@@ -10096,7 +10096,7 @@
       "actual": 39.93,
       "estimate": 38.44,
       "surp": 3.87,
-      "revenue": null
+      "revenue": 63.613
     }
   ],
   "QBTS": [
@@ -34220,14 +34220,14 @@
       "actual": 0.02,
       "estimate": null,
       "surp": 669.23,
-      "revenue": 0.13
+      "revenue": null
     },
     {
       "d": "2025-09-25",
       "actual": 0.04,
       "estimate": 0.01,
       "surp": 185.71,
-      "revenue": 0.13
+      "revenue": 0.142
     },
     {
       "d": "2025-12-18",
@@ -34262,7 +34262,7 @@
       "actual": 0.09,
       "estimate": 0.05,
       "surp": 92.84,
-      "revenue": null
+      "revenue": 0.164
     }
   ],
   "ROKU": [
