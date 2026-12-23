@@ -1,46 +1,19 @@
 {
-  "date": "2026-12-23",
-  "day_of_week": "Wednesday",
-  "theme_code": "THEME_VS_MATCH",
+  "date": "2026-12-24",
+  "day_of_week": "Thursday",
+  "theme_code": "THEME_MID_SELL",
   "meta_info": {
     "period_days": 10,
-    "total_count": 6,
+    "total_count": 5,
     "source_desc": "최근 10일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "NVDA",
-      "name": "",
-      "raw_name": "NVIDIA CORP",
-      "value": 293930392.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
-    },
-    {
-      "rank": 2,
-      "ticker": "",
-      "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 180308396.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
-    },
-    {
-      "rank": 3,
-      "ticker": "PANW",
-      "name": "PANW",
-      "raw_name": "PALO ALTO NETWORKS INC",
-      "value": 130109103.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
-    },
-    {
-      "rank": 1,
       "ticker": "PLTR",
       "name": "",
       "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
-      "value": -69871080.0,
+      "value": -82678439.0,
       "type": "NET_SELL",
       "desc_key": "매도 1위"
     },
@@ -49,18 +22,36 @@
       "ticker": "AVGO",
       "name": "",
       "raw_name": "BROADCOM INC EXOF 005644980 SG9999014823",
-      "value": -54724375.0,
+      "value": -76909751.0,
       "type": "NET_SELL",
       "desc_key": "매도 2위"
     },
     {
       "rank": 3,
+      "ticker": "TSLA",
+      "name": "",
+      "raw_name": "TESLA INC",
+      "value": -76382509.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 3위"
+    },
+    {
+      "rank": 4,
+      "ticker": "SOXL",
+      "name": "",
+      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+      "value": -71385960.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
+    },
+    {
+      "rank": 5,
       "ticker": "IONQ",
       "name": "",
       "raw_name": "IONQ INC. CL.A DL- 0001",
-      "value": -52435865.0,
+      "value": -70002088.0,
       "type": "NET_SELL",
-      "desc_key": "매도 3위"
+      "desc_key": "매도 5위"
     }
   ]
 }
