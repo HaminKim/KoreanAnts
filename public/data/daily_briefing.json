@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-25",
-  "day_of_week": "Friday",
-  "theme_code": "THEME_HOT_FRIDAY",
+  "date": "2026-12-26",
+  "day_of_week": "Saturday",
+  "theme_code": "THEME_WEEKEND_TOTAL",
   "meta_info": {
-    "period_days": 5,
+    "period_days": 20,
     "total_count": 5,
-    "source_desc": "최근 5일간 데이터"
+    "source_desc": "최근 20일간 데이터"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "",
+      "ticker": "NVDA",
       "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 214799274.0,
+      "raw_name": "NVIDIA CORP",
+      "value": 668448306.0,
       "type": "NET_BUY",
       "desc_key": "매수 1위"
     },
     {
       "rank": 2,
-      "ticker": "CBRS",
-      "name": "CBRS",
-      "raw_name": "CEREBRAS SYSTEMS INC",
-      "value": 50582347.0,
+      "ticker": "",
+      "name": "",
+      "raw_name": "ANTHROPIC PBC CL. A O.N.",
+      "value": 565616018.0,
       "type": "NET_BUY",
       "desc_key": "매수 2위"
     },
     {
       "rank": 3,
-      "ticker": "",
-      "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": 39684302.0,
+      "ticker": "PANW",
+      "name": "PANW",
+      "raw_name": "PALO ALTO NETWORKS INC",
+      "value": 230338573.0,
       "type": "NET_BUY",
       "desc_key": "매수 3위"
     },
     {
       "rank": 4,
-      "ticker": "TWST",
-      "name": "TWST",
-      "raw_name": "TWIST BIOSCIENCE CORP",
-      "value": 39498913.0,
+      "ticker": "SOXL",
+      "name": "",
+      "raw_name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+      "value": 208770461.0,
       "type": "NET_BUY",
       "desc_key": "매수 4위"
     },
     {
       "rank": 5,
-      "ticker": "VOO",
+      "ticker": "QQQM",
       "name": "",
-      "raw_name": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
-      "value": 20221911.0,
+      "raw_name": "INVESCO NASDAQ 100 ETF",
+      "value": 115359810.0,
       "type": "NET_BUY",
       "desc_key": "매수 5위"
     }
