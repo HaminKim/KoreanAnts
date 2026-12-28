@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "day_of_week": "Monday",
-  "theme_code": "THEME_WEEKLY_TREND",
+  "date": "2026-12-29",
+  "day_of_week": "Tuesday",
+  "theme_code": "THEME_PANIC_SELL",
   "meta_info": {
     "period_days": 5,
     "total_count": 5,
@@ -10,48 +10,48 @@
   "items": [
     {
       "rank": 1,
-      "ticker": "",
+      "ticker": "TSLA",
       "name": "",
-      "raw_name": "ANTHROPIC PBC CL. A O.N.",
-      "value": 269549752.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 1위"
+      "raw_name": "TESLA INC",
+      "value": -137687721.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 1위"
     },
     {
       "rank": 2,
-      "ticker": "CBRS",
-      "name": "CBRS",
-      "raw_name": "CEREBRAS SYSTEMS INC",
-      "value": 50793282.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 2위"
+      "ticker": "PLTR",
+      "name": "",
+      "raw_name": "PALANTIR TECHNOLOGIES INC CL A",
+      "value": -87828912.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 2위"
     },
     {
       "rank": 3,
-      "ticker": "TWST",
-      "name": "TWST",
-      "raw_name": "TWIST BIOSCIENCE CORP",
-      "value": 39754232.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 3위"
+      "ticker": "AVGO",
+      "name": "",
+      "raw_name": "BROADCOM INC EXOF 005644980 SG9999014823",
+      "value": -68903087.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 3위"
     },
     {
       "rank": 4,
-      "ticker": "",
+      "ticker": "IONQ",
       "name": "",
-      "raw_name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
-      "value": 33285374.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 4위"
+      "raw_name": "IONQ INC. CL.A DL- 0001",
+      "value": -60452764.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 4위"
     },
     {
       "rank": 5,
-      "ticker": "VOO",
+      "ticker": "GOOGL",
       "name": "",
-      "raw_name": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
-      "value": 23316715.0,
-      "type": "NET_BUY",
-      "desc_key": "매수 5위"
+      "raw_name": "ALPHABET INC CL A",
+      "value": -57782242.0,
+      "type": "NET_SELL",
+      "desc_key": "매도 5위"
     }
   ]
 }
