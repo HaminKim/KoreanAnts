@@ -1,44 +1,59 @@
 {
   "fire": [
     {
-      "name": "IRIS ENERGY LTD",
-      "name_kr": "아이렌",
-      "ticker": "IREN",
-      "file_ticker": "IRIS ENERGY LTD",
-      "close": 13.04,
-      "price_change": 0.030830039525691605,
-      "net_buy_sum": -7442255,
+      "name": "IONQ INC. CL.A DL- 0001",
+      "name_kr": "",
+      "ticker": "IONQ",
+      "file_ticker": "IONQ INC. CL.A DL- 0001",
+      "close": 32.49,
+      "price_change": 0.0473887814313347,
+      "net_buy_sum": -4359594,
       "buy_score": 2,
-      "sell_score": 3,
-      "last_date": "2026-12-30",
+      "sell_score": 6,
+      "last_date": "2026-12-31",
       "comment": "개미 털고 세력 떡상 중 🚀"
     }
   ],
-  "bottom": [
+  "top": [
     {
-      "name": "SNDSK CRP ORD WI",
-      "name_kr": "샌디스크",
-      "ticker": "SNDK",
-      "file_ticker": "SNDSK CRP ORD WI",
-      "close": 85.55,
-      "price_change": -0.020270270270270226,
-      "net_buy_sum": -46014564,
-      "buy_score": 1,
-      "sell_score": 7,
-      "last_date": "2026-12-30",
-      "comment": "공포에 줍줍할 기회인가 💎"
-    },
+      "name": "NETSKOPE INC-CL A",
+      "name_kr": "",
+      "ticker": "NTSK",
+      "file_ticker": "NETSKOPE INC-CL A",
+      "close": 43.72,
+      "price_change": 0.09272681829542617,
+      "net_buy_sum": 4519748,
+      "buy_score": 2,
+      "sell_score": 0,
+      "last_date": "2026-12-31",
+      "comment": "고점 판독기 삐빅... 조심해 ⚠️"
+    }
+  ],
+  "bottom": [
     {
       "name": "INTEL CORP",
       "name_kr": "인텔",
       "ticker": "INTC",
       "file_ticker": "INTEL CORP",
-      "close": 56.57,
-      "price_change": -0.0246551724137931,
-      "net_buy_sum": -27308236,
-      "buy_score": 1,
-      "sell_score": 7,
-      "last_date": "2026-12-30",
+      "close": 55.52,
+      "price_change": -0.027159628526371073,
+      "net_buy_sum": -31674298,
+      "buy_score": 0,
+      "sell_score": 8,
+      "last_date": "2026-12-31",
+      "comment": "공포에 줍줍할 기회인가 💎"
+    },
+    {
+      "name": "ADVANCED MICRO DEVICES INC",
+      "name_kr": "AMD",
+      "ticker": "AMD",
+      "file_ticker": "ADVANCED MICRO DEVICES INC",
+      "close": 466.37,
+      "price_change": -0.030617335273331985,
+      "net_buy_sum": -24141156,
+      "buy_score": 0,
+      "sell_score": 8,
+      "last_date": "2026-12-31",
       "comment": "공포에 줍줍할 기회인가 💎"
     }
   ],
@@ -48,12 +63,12 @@
       "name_kr": "",
       "ticker": "TWST",
       "file_ticker": "TWIST BIOSCIENCE CORP",
-      "close": 120.2,
-      "price_change": -0.03770714914738607,
-      "net_buy_sum": 255319,
-      "buy_score": 3,
+      "close": 118.5,
+      "price_change": -0.029722426922132117,
+      "net_buy_sum": 4736950,
+      "buy_score": 4,
       "sell_score": 0,
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "comment": "물타기하다 익사한다... 도망쳐! 🩸"
     }
   ]
